@@ -6,9 +6,9 @@ X-WR-CALNAME:練馬区 学校体育館個人開放
 TIMEZONE-ID:Asia/Tokyo
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:D22gJRRC7GxrUTwZNArym
+UID:ItJsPJ7ORnXfDFVLaAnj4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261101T140000
 DTEND:20261101T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 硬式テニス
@@ -20,9 +20,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GWfCF2XJxxHC_GoUq4rXZ
+UID:XwAaKzW0ESmJ9EWSd5y1_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261101T130000
 DTEND:20261101T150000
 SUMMARY:南町小学校 - パドルテニス
@@ -34,9 +34,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tuCCl72v-IwpAaEEQT2gM
+UID:sWJ4824dxVQgRZJlmNWMH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261101T140000
 DTEND:20261101T160000
 SUMMARY:石神井小学校 - ラケットテニス
@@ -48,9 +48,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0kzXZMB8fJ434GrmPKD-D
+UID:10Z-LYuCa6OBkMYxkNjqC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:早宮小学校 - バレーボール
@@ -62,9 +62,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tOwKUZyEkwllfJdI1L3uw
+UID:sYCmGpctXCi9YOU34DPCy
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T180000
 DTEND:20261102T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -76,9 +76,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_vR4-H7sUU7h-S3eWDbxa
+UID:4opb9q8X66iARtPa7GneP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T180000
 DTEND:20261102T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -90,9 +90,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:AK-cUAUi6gnzlNkWIdXx4
+UID:cjxMSIv4hobnr3PIMIj_9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:南町小学校 - テニス
@@ -104,9 +104,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Abw4jx7OSmRGx77uNlVDA
+UID:NQjVLtePx4TvJzvPmJmjH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:石神井小学校 - バドミントン
@@ -118,9 +118,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OfnKuhJdTDEfTLvmt3EAU
+UID:Vaq8NBp4BAVsZTADcSqJ4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:上石神井北小学校 - ソフトバレーボール
@@ -132,9 +132,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:KpkJbdSI_c6sLFtSBbOuS
+UID:cOfkK5gZFH2JL9CRbiXN5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -146,9 +146,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:G1-MP2ClmvT55zWe2c6Ox
+UID:3YP8Aak1-quooHimTnywi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -160,9 +160,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Drzn_bf4tlE-0GQ5iX4HD
+UID:UW7akqQrL1z3iMYELclLC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:豊玉中学校 - バドミントン
@@ -174,9 +174,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:-P9HJYx-Knhpesnvn8vG0
+UID:LzSFoKpoDFZ4snV5Vsf0a
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -188,9 +188,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:uNHeILxos_oKaRGjQhZdo
+UID:xwDchEOhbgoJasf2w37eq
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261102T190000
 DTEND:20261102T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -202,9 +202,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:psDw8Xx4uenrKiqrEMeng
+UID:I0D177uW-FSUMItzodrGf
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:小竹小学校 - バレーボール
@@ -216,9 +216,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Yjp-5YZbsFw0pV2NbFR8L
+UID:Z3U14mefjaluHBU46rRw1
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T180000
 DTEND:20261103T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -230,9 +230,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7tkCF0hBsVVAbOJTH1Qzx
+UID:BSwdqPVVwScopE9-pZcW4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T180000
 DTEND:20261103T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -244,9 +244,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3EykbaM1jQeyxhiuejJOR
+UID:1OPMN7jwIrq6ERHe9xEJ-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:開進第四小学校 - ラケットテニス
@@ -258,9 +258,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TQVy5R1zC-kUhU9IFqDLr
+UID:0HoW8h-4czxnAGd6yuvQm
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:南町小学校 - バドミントン
@@ -272,9 +272,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GwcgmJHdUnzqL9UPhfJuy
+UID:udmDouosztLuIf38QLIjT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:練馬小学校 - 卓球
@@ -286,9 +286,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_r6aKkDkTygxQtE3gJmjy
+UID:RWJ4d-_wcNUbu2sZ6rTiI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:練馬小学校 - ラケットテニス
@@ -300,9 +300,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:l4ApeqnIBpZuTde8Bkt1i
+UID:2zxM5oes42A-rnPuHE3wO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:豊渓小学校 - 卓球
@@ -314,9 +314,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:IIr8jOYfTCMOKeu-6wTQ1
+UID:_cieJUMKhMyZFqqk5jr4E
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:大泉第一小学校 - バレーボール
@@ -328,9 +328,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5bX1RrQhNUcnu-CpQbqo_
+UID:j_crP7RdjluywYwwWiVNS
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261103T190000
 DTEND:20261103T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -342,9 +342,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:a8DpaP00PdPi7nzI8ndxX
+UID:eIunDKSYUONnD4utSnl6n
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:南町小学校 - 卓球
@@ -356,9 +356,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:o7KxIjl_Ln97a-IfH0Sh8
+UID:ULQj29xSkiThaUh3bj5ur
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:南町小学校 - パドルテニス
@@ -370,9 +370,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ttLRDG2TfOp9rincgOZQn
+UID:N6ESyDEWXG-5pz7b7Jbsp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:北町西小学校 - ラケットテニス
@@ -384,9 +384,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:AuIssNWH1RcEy20Vh_D4_
+UID:L0xfaeNkiXg-WkAUPWBW5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:光が丘四季の香小学校 - ラケットテニス
@@ -398,9 +398,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:s6-XoQ3Je5cVuLdonq9np
+UID:cx9Z1ZopAp_E8EuQGgp-9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:石神井小学校 - 卓球
@@ -412,9 +412,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DN4wGqCyoYWq-hjcp-Rl9
+UID:B_xqwdlRjiqNHChYAH2Yr
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:石神井小学校 - インディアカ
@@ -426,9 +426,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xaRaKOrbbLVNdkAqL2PLT
+UID:0i5idCmBhlpQZa6HqbFKS
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:上石神井北小学校 - バドミントン
@@ -440,9 +440,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HQ4D4q_hHAOPio1EkO18I
+UID:qEah_4JYWF-fCPvc6ceh7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:大泉西小学校 - 卓球
@@ -454,9 +454,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Z1SAHZEvfFSqzOy2Uye30
+UID:QIcSN3qK1A3h_FWga7mSt
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -468,9 +468,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:a8e6mKRbnOF2XhzpgSi0l
+UID:Vzt5QqwNfFzPZwKx7ku3H
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -482,9 +482,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:kkXzYBaq9TRZav6Ip1k7v
+UID:xqlhh6bIr9RpG-gXEITNo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -496,9 +496,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Jpif5wZ-RAYWaGfQXEjBr
+UID:VHuVp-7ZD2MSQ3E0gE8VB
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261104T190000
 DTEND:20261104T210000
 SUMMARY:大泉中学校 - 卓球
@@ -510,9 +510,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DX-zv5WZOZlz5qLQ0odyU
+UID:r8brUPytwHzYVWq_Y8-HY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261105T190000
 DTEND:20261105T210000
 SUMMARY:練馬小学校 - 軽スポーツ（卓球・ラケットテニス
@@ -525,9 +525,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:j2OpiTiYxHDKcKT9xZwPD
+UID:_oArxtUjjTcsTz53n5K5j
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261105T190000
 DTEND:20261105T210000
 SUMMARY:上石神井北小学校 - 卓球
@@ -539,9 +539,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rwxwUTEeAZfqm5UZaana4
+UID:CPzhqYnEFUIlCQumOaRbL
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261105T190000
 DTEND:20261105T210000
 SUMMARY:大泉第一小学校 - 卓球
@@ -553,9 +553,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:AUgWUWzJYJuKKv_o2D7X_
+UID:xx5qoNYf9dEdGBkvHvPhW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261105T190000
 DTEND:20261105T210000
 SUMMARY:大泉第一小学校 - バドミントン
@@ -567,9 +567,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OTESpCWaOisGrXhI4rEbb
+UID:KJCo0cvZBiSm6Y5JTmi9D
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261105T190000
 DTEND:20261105T210000
 SUMMARY:開進第三中学校 - 初心者テニス教室
@@ -581,9 +581,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VwH3OF1T8OwOCJT2wcQBy
+UID:vgNg1pMLasKcIAbUt1DS5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261106T190000
 DTEND:20261106T210000
 SUMMARY:小竹小学校 - ラケットテニス
@@ -595,9 +595,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TZ5EFx_F57A5FHlw4y75h
+UID:x6Tjiozaw5o9FV9Z-h6xt
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261106T190000
 DTEND:20261106T210000
 SUMMARY:早宮小学校 - キャッチバレー
@@ -609,9 +609,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SpV_7p46ziNQIuK9kBgxu
+UID:TTAW28huHAiTfU0s3niLh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261106T190000
 DTEND:20261106T210000
 SUMMARY:開進第四小学校 - バドミントン
@@ -623,9 +623,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:D-KsAsFrq-CIgw8pln-BW
+UID:GyHfmjaxZzVmnF0NULMQi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261106T190000
 DTEND:20261106T210000
 SUMMARY:北町西小学校 - 軽スポーツ（卓球・ラケットテニ
@@ -638,9 +638,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tEImAeCrKBmYjQt6tHbxU
+UID:WmmxISc4PChoS9FsHNdm-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261106T190000
 DTEND:20261106T210000
 SUMMARY:光が丘四季の香小学校 - 卓球
@@ -652,9 +652,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OzTXWNKwdz4oVxhAhd46H
+UID:r2z90qGpV9MDp2Bjh4iXR
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261106T190000
 DTEND:20261106T210000
 SUMMARY:関中学校 - バドミントン
@@ -666,9 +666,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:er8QKkuUPaQzY_fpDa_oQ
+UID:QHGeykajwWgHuYtwVNl-3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261107T190000
 DTEND:20261107T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -680,9 +680,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:-e6KHuohV3Nqvm9tiYjOm
+UID:YUthyL_yQMo4wLX0VeGfn
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261107T190000
 DTEND:20261107T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -694,9 +694,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jqx7AEB2w_KHtj9tRrvSY
+UID:kA6CFuabRWsGJObWpr13k
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261107T140000
 DTEND:20261107T160000
 SUMMARY:大泉西小学校 - バレーボール
@@ -708,9 +708,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:bwqhL7X38OYCMLvrz_xjj
+UID:UhTeaYVmA5VBIM34pMaD0
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261107T183000
 DTEND:20261107T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -722,9 +722,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VeFHweTBfIWencCa0fnjz
+UID:wga4TCaEvzQCvR2TJN7OP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261107T190000
 DTEND:20261107T210000
 SUMMARY:豊玉中学校 - フットサル
@@ -736,9 +736,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:uva9zAp1FsQ6F20dKedyg
+UID:LoIUMz8Jr2nlAMpWqm-xs
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261108T173000
 DTEND:20261108T200000
 SUMMARY:開進第一小学校 - ミニバスケット
@@ -750,9 +750,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cQg776UhWLFwPpefScHAl
+UID:Oiuv0y1CiWKU_rdrHwbFR
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261108T173000
 DTEND:20261108T200000
 SUMMARY:開進第一小学校 - バドミントン
@@ -764,9 +764,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vE9VUfNxduBaaxWOzCDCC
+UID:iWcEvWWvBw7itWGqwCkEW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261108T120000
 DTEND:20261108T140000
 SUMMARY:北町西小学校 - バレーボール
@@ -778,9 +778,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:MsPz_XkKbwmj5IzQ5-5qi
+UID:GigNdmVSkfgKEAJcXU8KC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261108T123000
 DTEND:20261108T143000
 SUMMARY:関中学校 - バレーボール
@@ -792,9 +792,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Q0hDCAKnuQcPBB0ZEAtrB
+UID:De5X3hKEJBg7OmXBoBfZJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T180000
 DTEND:20261109T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -806,9 +806,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:udQeXV-jud6PrlIGt5ou5
+UID:GNM_NPz7Wk3m6RthCmqBB
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T180000
 DTEND:20261109T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -820,9 +820,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:w4IU18v9BpWLzX2CCklSi
+UID:pD2RriuAnju_ZGyQw7Nxx
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T190000
 DTEND:20261109T210000
 SUMMARY:石神井小学校 - バドミントン
@@ -834,9 +834,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:XrsOlclEqTVqMEZ7oqR-q
+UID:wIgZ08jpTCtlBz5UfCNXf
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T190000
 DTEND:20261109T210000
 SUMMARY:上石神井北小学校 - ソフトバレーボール
@@ -848,9 +848,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:hQKpKOuHbuqjw29CO69u7
+UID:s9-YcTAYtnEy121hoWz5y
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T190000
 DTEND:20261109T210000
 SUMMARY:豊玉中学校 - バドミントン
@@ -862,9 +862,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Ipblms2ggKFVnUHmuJPlv
+UID:G4EBurU9mNbs2Fk2jBKCt
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T190000
 DTEND:20261109T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -876,9 +876,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TfJcmBnk40KAvUYUDIr5w
+UID:-Af-hpcaiFbX1-AUTxQm3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T190000
 DTEND:20261109T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -890,9 +890,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:YZki6MuPbmgA4WwYzTsND
+UID:oy_skUmtUJG7kfY5hBFm1
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261109T190000
 DTEND:20261109T210000
 SUMMARY:関中学校 - バドミントン
@@ -904,9 +904,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8V1PXc9FjPRMpV6EZ-_I3
+UID:t8R0_LTHoGcWSH70KA2ca
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:小竹小学校 - バレーボール
@@ -918,9 +918,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qPrarUuTuCRVspVZdP2_T
+UID:eNUO39ZQ22vfOTx3a3ooP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T180000
 DTEND:20261110T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -932,9 +932,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:j9WCFU4BHHv69m2B0s-en
+UID:NXbKP5Xfjtf2uVkIgEXGs
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T180000
 DTEND:20261110T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -946,9 +946,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oSMHr3JUZ7xCcfG8qpe-o
+UID:lT5IeB7x97ze1qVWmGo8e
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:開進第四小学校 - ラケットテニス
@@ -960,9 +960,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:z-IjnpmYDayd1Mob64wTg
+UID:kGZxOI0D23uUHOA2W7m85
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:練馬小学校 - 卓球
@@ -974,9 +974,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HnyNzSmBcIegRZLTl4kEu
+UID:POQfj03ssU6Cb3ntfuMXd
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:練馬小学校 - ラケットテニス
@@ -988,9 +988,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Tnyd5EQVBQA5ZJI_Rl_hT
+UID:FcDZYcOmI-iDUj8xp1uZJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:豊渓小学校 - 卓球
@@ -1002,9 +1002,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TnzEFpzNQhaeNfN-njBPe
+UID:Y69sywaku1ZjMdXulb9H-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:大泉第一小学校 - バレーボール
@@ -1016,9 +1016,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:W14uKzROnP-ZypyDrNJSA
+UID:w6AdTPmyPgikOYOPH0gyf
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -1030,9 +1030,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tO0LUymyb34aFRfMjAtVX
+UID:E6I92OtZiuZB7pyvAJbTq
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -1044,9 +1044,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1KZz57Hs9QMK1Ztc6BBge
+UID:orG7f3kO_cqRn_lpGDTyB
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261110T190000
 DTEND:20261110T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -1058,9 +1058,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:u0KFFBD18yC_2pXTSowiU
+UID:1GnDaEiM8bEMFSsPGLzJJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:早宮小学校 - バドミントン
@@ -1072,9 +1072,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:iepcQ03iY-LCgUNWWCIMb
+UID:Je0_yhE5T4hN2WbYK2rpM
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:北町西小学校 - ラケットテニス
@@ -1086,9 +1086,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:uPnizsNEHJlzJjBQ7TfD0
+UID:o8aEApua4LT3QC9xywL8D
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T183000
 DTEND:20261111T210000
 SUMMARY:豊渓小学校 - バレーボール
@@ -1100,9 +1100,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:A-kUccKdl8ljZcTjvpftb
+UID:v6G8-Hgb-u3u9DoGaPT0y
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:石神井小学校 - 卓球
@@ -1114,9 +1114,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:X5Y2kU2DC8_6107SCUueN
+UID:j2XSSW-rl3ZlBB1Omv95D
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:石神井小学校 - インディアカ
@@ -1128,9 +1128,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QZbcvHQ_ExCxUZCFOB43b
+UID:Y6zmds5AnmdwA1qez-StF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:上石神井北小学校 - バドミントン
@@ -1142,9 +1142,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:onNHHlZZcQJlja6idlR2V
+UID:rqEngAi6FYIHIxVoQcI6k
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:大泉西小学校 - 卓球
@@ -1156,9 +1156,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:KEw7vwPoF2JQbDIDWV113
+UID:gAnlz6tLzGLbpgxUc3Hr6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -1170,9 +1170,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2TcqwOh9NvFw5OCClTZC5
+UID:ijMTWxlrnAxgjjl548IMh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -1184,9 +1184,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5EkJvxPR1MYZefOnSbJCu
+UID:NaCIg8HQ4y09dNigqK7k9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -1198,9 +1198,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:yD_CSE-l_FTMVWHIkZjpV
+UID:Lt7DrcJjzbKym7MqYg1Bx
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -1212,9 +1212,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6Eq3WPuL39Gpvzc5OSqkP
+UID:sY5nQe38Ly67VTR13M4L8
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261111T190000
 DTEND:20261111T210000
 SUMMARY:大泉中学校 - 卓球
@@ -1226,9 +1226,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7ksZ69mBsmcubhsJ8ydMi
+UID:mvs8PCGuUdP10rb7ri9WF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:練馬小学校 - 軽スポーツ（卓球・ラケットテニス
@@ -1241,9 +1241,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1GCLzsZWgCeCTqzeI3p-G
+UID:ui9Ony2hc1KW74I8JDoW-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:豊渓小学校 - バドミントン
@@ -1255,9 +1255,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1Oop_E6Z4O_s00m-rpta9
+UID:iRmHmOLzewlIEDtzPxaT6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:上石神井北小学校 - 卓球
@@ -1269,9 +1269,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VEe0Nn-GLJQ5zC-qf1wNJ
+UID:zlzBp_o6POTmtGV8GGztA
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:大泉第一小学校 - 卓球
@@ -1283,9 +1283,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xP8kIQQx3OIOl-D3sDyHW
+UID:pI2P8QMhikjXxDtmqzmSD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:大泉第一小学校 - バドミントン
@@ -1297,9 +1297,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_8_WewM3FMsQpSNmjfigE
+UID:XMqPFCZlVUxu4FPTsOBh2
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -1311,9 +1311,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:sNghq3wVoEsIvLjIZa0v4
+UID:FiFvl7dBdAm7Qvwf-hLEV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -1325,9 +1325,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:F5ytfxTW2WDyB3v4rTMrU
+UID:l8MoNqnghQ23GPQLsgF0T
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261112T190000
 DTEND:20261112T210000
 SUMMARY:開進第三中学校 - 初心者テニス教室
@@ -1339,9 +1339,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:R7vAZnzJb5id_FouaxSjH
+UID:fhfhXJhxWgK16OLmSuk2O
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261113T190000
 DTEND:20261113T210000
 SUMMARY:開進第四小学校 - バドミントン
@@ -1353,9 +1353,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1YRE1WE8FNc1z75t2FSmN
+UID:n4Rp39z9a_wBlAuX1PVHc
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261113T190000
 DTEND:20261113T210000
 SUMMARY:北町西小学校 - 卓球
@@ -1367,9 +1367,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Bt86w8jFPa1gCnUT9eMV2
+UID:XRm3wz6KWXMCm4DO3-8-3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261113T190000
 DTEND:20261113T210000
 SUMMARY:関中学校 - バドミントン
@@ -1381,9 +1381,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3WCWb7hP-So3ezkOj0coN
+UID:2FmP2BXhleE8a3UKNurHp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261114T190000
 DTEND:20261114T210000
 SUMMARY:早宮小学校 - インディアカ
@@ -1395,9 +1395,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8XGvm0ZoOPcmODENkdP72
+UID:2KpO09e8H6tY5YWnL1mBa
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261114T140000
 DTEND:20261114T160000
 SUMMARY:大泉西小学校 - バレーボール
@@ -1409,9 +1409,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:c4-dm1UlW2OQ0YdZ3LF0l
+UID:5QrR9a0k7aB8n4WELRUrj
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261114T183000
 DTEND:20261114T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -1423,9 +1423,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GPJJOrsjSu4IKwyoMUa40
+UID:vmg3DlFugcM2fyH57xWlg
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261115T140000
 DTEND:20261115T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 硬式テニス
@@ -1437,9 +1437,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:spqXYQvwOl_ur1E0t6Luu
+UID:fs5tFW_KVknQDJkzljpG3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261115T100000
 DTEND:20261115T120000
 SUMMARY:石神井西小学校 - バドミントン
@@ -1451,9 +1451,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vqmQ0UcBYdUC3OuCzIlzw
+UID:4Z-rPMhvCM7SAAUtF12bs
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261116T190000
 DTEND:20261116T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -1465,9 +1465,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:RRFS7Zjnqn2qpGfwl0iE2
+UID:-_VCcXE5F5wZKdG-j-9Io
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261116T190000
 DTEND:20261116T210000
 SUMMARY:早宮小学校 - バレーボール
@@ -1479,9 +1479,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:yDvvp7H3q1Rj6Nuk6L4EP
+UID:cvD1joIXCXwLBSo6KEkEW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261116T180000
 DTEND:20261116T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -1493,9 +1493,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:f5ccc-Hol8lTv7ryDVP42
+UID:HjNwCO9ShJKx-S72yRWVT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261116T180000
 DTEND:20261116T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -1507,9 +1507,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HYdCfIoTndHnP67wgj7v6
+UID:s2mjUyU0qMgIAEJ-kkWam
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261116T190000
 DTEND:20261116T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -1521,9 +1521,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8V6NAdZ3qZIcO20H_3IE_
+UID:NkcG1rUtFXfppUrlnjHKk
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261116T190000
 DTEND:20261116T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -1535,9 +1535,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nIZGkGe7KMN4u6iuv13l-
+UID:FYStFWD8XxLYKb_YNVLdJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261117T180000
 DTEND:20261117T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -1549,9 +1549,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:EmZffSpC95ZbJdfIFxvBP
+UID:s23iJYh1cOabHsEd3Zzcq
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261117T180000
 DTEND:20261117T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -1563,9 +1563,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:AM567AMWbFjmTTEPa8Flv
+UID:m3Rnvh_adf95u1gqyimhs
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261117T190000
 DTEND:20261117T210000
 SUMMARY:豊渓小学校 - 卓球
@@ -1577,9 +1577,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rllhAem0D-8JCCtLoIt5Z
+UID:xbejkg-0Cf8WIT87cpssX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261117T190000
 DTEND:20261117T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -1591,9 +1591,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fGADWeBrZTdfVm0wloE5J
+UID:ZcM86trzzirow4spbERJP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261117T190000
 DTEND:20261117T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -1605,9 +1605,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:zD2545-A3wNoYi8IOo4Ez
+UID:1Fp6NJpO5yy5pDe68SiyU
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261117T190000
 DTEND:20261117T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -1619,9 +1619,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6q8urXx8ninqk8aWTss2F
+UID:6Grxebmf_g6rUQdkBspvv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T180000
 DTEND:20261118T200000
 SUMMARY:光が丘春の風小学校 - バスケットボール
@@ -1633,9 +1633,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7NIOqhr4Y6mb3ZyCSSUf5
+UID:NnwWFNVWZ2y4bRaYpvNkD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:光が丘夏の雲小学校 - 軽スポーツ（バドミントン
@@ -1648,9 +1648,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lqYRBUQO4CIbW4XWaJWIz
+UID:Lbwj2G5Adnt3Em98bBnzz
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:大泉西小学校 - 卓球
@@ -1662,9 +1662,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HBztpHP3OSMO8BjorzTje
+UID:VeI3jqinY0kWp7AwsgKQI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -1676,9 +1676,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OlZ35TdkyoIkyY0tcDkux
+UID:o9Gvk85RIvCEU9f6p01Rc
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -1690,9 +1690,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:p6OInsOUS2M4_cVMPUwKk
+UID:z4LLxrgPiNa5IpTCNUGbF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -1704,9 +1704,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:U4G7NmJfDwR9bpHa0ainw
+UID:NIyBHFkkaoGA47ZJ23OXv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -1718,9 +1718,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:H4L0o411mRvN5u26_jzau
+UID:hWE9FC-FhygVCz-b0bgCE
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261118T190000
 DTEND:20261118T210000
 SUMMARY:大泉中学校 - 卓球
@@ -1732,9 +1732,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:wkpPFZno99Uz6W0M1w6vU
+UID:3gnmNwgC2QUkKRNfeFvhg
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:豊玉小学校 - バドミントン
@@ -1746,9 +1746,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8AABzZfk5wKoEHn2geU-e
+UID:6Ows4h_nM2NzpPo4L4RCK
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T180000
 DTEND:20261119T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -1760,9 +1760,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dX9gVL5IEbRTBHUkIMohg
+UID:UX1fEDMhxrxK9-DopUAnw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:光が丘夏の雲小学校 - バドミントン
@@ -1774,9 +1774,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tKqcZSqsZ3NWDBpLpPB6Y
+UID:el6CQ_uUzf3Obt5P6pKvN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:光が丘夏の雲小学校 - 卓球
@@ -1788,9 +1788,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:MHw5WGsSF9bPCYgq6UaHm
+UID:PxvYpLrXMIGYawMYnZUHw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:石神井台小学校 - バドミントン
@@ -1802,9 +1802,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ijCWQTE__AHPXx4OI0bTX
+UID:TcP_TVpSdcAcI6S_SX8Mw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -1816,9 +1816,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:wGhAflCflKIk5UFm1EuEh
+UID:fNZzZgEUpOc15au25zhFC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -1830,9 +1830,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ogPXz2Ar424LMPhmUsU2K
+UID:6VNevKRieR8g6CAsmBK4Q
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261119T190000
 DTEND:20261119T210000
 SUMMARY:開進第三中学校 - 初心者テニス教室
@@ -1844,9 +1844,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:v9W57BQbdpsKhlx5mPnDI
+UID:bEHIQYmgiJWxnPf43_7CJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261120T190000
 DTEND:20261120T210000
 SUMMARY:豊玉小学校 - ラケットテニス
@@ -1858,9 +1858,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:smzvUj7lEs9wfL8VN1HMH
+UID:wCDIpKTbUW68Q5zmZKx_p
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261120T190000
 DTEND:20261120T210000
 SUMMARY:早宮小学校 - キャッチバレー
@@ -1872,9 +1872,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:I91NOcGhPtDuNYoXHeO9W
+UID:Qke8MGTRGwudx8G5hs3Jy
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261120T190000
 DTEND:20261120T210000
 SUMMARY:大泉南小学校 - バレーボール
@@ -1886,9 +1886,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oeNNKOgyYa2OqXg75EQ8k
+UID:tiBWyZM-pYl44T_8TWD_B
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261120T190000
 DTEND:20261120T210000
 SUMMARY:関中学校 - バドミントン
@@ -1900,9 +1900,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:syzZ2nD8ZvaQtFryED0Lw
+UID:sP0Q_-B0ew9LHhqFG0gWc
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261121T180000
 DTEND:20261121T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -1914,9 +1914,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:N50xflWQgf0LHoUvFAtdp
+UID:wivSRlc-RNF8absNeuUdh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261121T130000
 DTEND:20261121T150000
 SUMMARY:石神井西小学校 - ラケットテニス
@@ -1928,9 +1928,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DBorEzcvS-PGDJE8vVyC6
+UID:iUMurtHS7S44OoJtc8-1x
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261121T140000
 DTEND:20261121T160000
 SUMMARY:大泉西小学校 - バレーボール
@@ -1942,9 +1942,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1KK6Vplf4GdlM4U8WVmrN
+UID:aF39CtZ15yHwrIYOkP6eF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261121T183000
 DTEND:20261121T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -1956,9 +1956,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:zT3nlu7FWRD6YQJ-EXY8Z
+UID:T-kxL68OQZrjafYRQTh-K
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261121T190000
 DTEND:20261121T210000
 SUMMARY:橋戸小学校 - 軽スポーツ（卓球・ミニバス）
@@ -1970,9 +1970,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:e2ni0fmvoIo1MUNdg2GPK
+UID:DT_2ih0h4vopRpoCVoc5Q
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261121T190000
 DTEND:20261121T210000
 SUMMARY:豊玉中学校 - フットサル
@@ -1984,9 +1984,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1wV2m0ck5kRYdISy9AHeI
+UID:KuUzyQMGOEXIqd452EKt0
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261122T140000
 DTEND:20261122T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 卓球
@@ -1998,9 +1998,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:w1J5LJOjNxUJZk_ZKRY5K
+UID:lhhzyL2HQrSL99xGrp24V
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261122T100000
 DTEND:20261122T120000
 SUMMARY:石神井西小学校 - バドミントン
@@ -2012,9 +2012,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ayKYW2KHKvJvs3MtgJvPC
+UID:UBCHAya9ywJ_LqQ8-mk9r
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261122T123000
 DTEND:20261122T143000
 SUMMARY:関中学校 - バレーボール
@@ -2026,9 +2026,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QZCct1Uw6T0YcLKCf_Obj
+UID:sHqK8Ft0h0e3J37PMdrP_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261123T190000
 DTEND:20261123T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -2040,9 +2040,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:-1crncOkQpa-63M0Yk4TR
+UID:4j0-5xP70UlXosyOU_NOP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261123T180000
 DTEND:20261123T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -2054,9 +2054,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:BmoR40CGUelHRXBXw-at5
+UID:SArl3Hte0CWHxKr0muk8_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261123T180000
 DTEND:20261123T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -2068,9 +2068,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Q1S6vaZggoXGV3pFnGMCN
+UID:CXqd7LZbN0oaGq0VCM2Fh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261123T190000
 DTEND:20261123T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -2082,9 +2082,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:IlSCPOozMWulomEssjTyz
+UID:N4zVw2ffWQ8lVTyY4CtnG
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261123T190000
 DTEND:20261123T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -2096,9 +2096,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SyB349topby_GY6btTeoT
+UID:Imos1ukvJv-UXAwPib7vN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261124T180000
 DTEND:20261124T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -2110,9 +2110,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gapUuQP9R2d83FVuNVMRP
+UID:2IwjFUUeorRPNZHDvf7EE
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261124T180000
 DTEND:20261124T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -2124,9 +2124,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:eNMGp7A4BusU5A3YgtPnI
+UID:IzTU095ozcNjVV82PpZ2V
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261124T190000
 DTEND:20261124T210000
 SUMMARY:豊渓小学校 - 卓球
@@ -2138,9 +2138,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:hwf2dqWZ2PUBn0EEI7SlL
+UID:UJZwHlN3-VPB2GB89D6YT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261124T190000
 DTEND:20261124T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -2152,9 +2152,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lwXJI1OqSU4iC_Qwg05va
+UID:PnAh2HbUhhyh8ySOMT99i
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261124T190000
 DTEND:20261124T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -2166,9 +2166,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:mjH7U1sjMnXfHHjyOi3UQ
+UID:P1I8BTtIj3rZh1tpbyW-L
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261124T190000
 DTEND:20261124T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -2180,9 +2180,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:9HEMnw30_peBbgeSNAx6A
+UID:Q6jPNyra47ecv8peN6h70
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:早宮小学校 - バドミントン
@@ -2194,9 +2194,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:a_kv-H7SJp-36FmsjtBEW
+UID:plFwYq1tLJgNCb21wZUt5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T183000
 DTEND:20261125T210000
 SUMMARY:豊渓小学校 - バレーボール
@@ -2208,9 +2208,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:uCm6R6xbJNOC8_h7QUIZm
+UID:hMzjpoGzvbsSyLJHMzYev
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T180000
 DTEND:20261125T200000
 SUMMARY:光が丘春の風小学校 - バスケットボール
@@ -2222,9 +2222,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:01dxsweNKeJv4qG9pj5Ol
+UID:BrLvA35e89izbhwL_cYLC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:光が丘夏の雲小学校 - 軽スポーツ（バドミントン
@@ -2237,9 +2237,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Homn3enqNwbquZuB0uMMa
+UID:WCgLeBO7gRxiDC-MkwjTV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -2251,9 +2251,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:WGvHSNubqxN1De-he5_6M
+UID:RSXt9JMDpKO0lEiwR2K8j
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -2265,9 +2265,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jFTjfu8YVUIj2oJtmVvgh
+UID:LS8Rp6lW4vB_BDoeA8RYV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -2279,9 +2279,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qDIhAsjO2E2fGJT-Hw_dX
+UID:Dkf_HNqb-IUZgrkDWHvpZ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -2293,9 +2293,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:mQ4WuuekNGaj5mazgiydY
+UID:wB9j0UMRok2lsGaueXBcX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261125T190000
 DTEND:20261125T210000
 SUMMARY:大泉中学校 - 卓球
@@ -2307,9 +2307,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Q6kB3Zo7gS46Jr8BmuVRg
+UID:0Q7tl1juj58i-pm_jD9uk
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:豊玉小学校 - バドミントン
@@ -2321,9 +2321,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tmn_5dzdFd7G1kqcz7HXc
+UID:lBKn_YjMiKnPQ7EyxE8Iw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:豊渓小学校 - バドミントン
@@ -2335,9 +2335,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:D_FMrvnRbXLojZZyRAzfh
+UID:D2EMCn9iqUieTyQ5RMfG4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T180000
 DTEND:20261126T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -2349,9 +2349,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:58LSBDRz-LPeIs_6A1Mkq
+UID:ZeRl7fKoBpLnPBL5Qcsvc
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:光が丘夏の雲小学校 - バドミントン
@@ -2363,9 +2363,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:uxfldkU9S7WdvdYxzwznh
+UID:tWUoxybYg_R3kMn29aPXY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:光が丘夏の雲小学校 - 卓球
@@ -2377,9 +2377,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fNF4sXmz4j1NpVDjnh398
+UID:9xJctVRMTzGx7qasANXz6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:石神井台小学校 - バドミントン
@@ -2391,9 +2391,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lRRVRrMDBLGts1GcgQgtx
+UID:oBdFSc861c9W7g72hHCv1
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:光和小学校 - バドミントン
@@ -2405,9 +2405,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SXoRy_pMyOYQt9w7iFQFy
+UID:oUlknLkIZxydfSd17QKFu
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -2419,9 +2419,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oQpbNvHP-Q7X8D5k9qV-X
+UID:sAXGBU_0olME5ruELfV3L
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -2433,9 +2433,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xkOvBEuM5gGwtgOnPtmxn
+UID:lHkUB9Po4gNmTBcJc3Jzm
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261126T190000
 DTEND:20261126T210000
 SUMMARY:開進第三中学校 - 初心者テニス教室
@@ -2447,9 +2447,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Nat7raMjcQ0xTpcqelIYH
+UID:WO_FE7tDu2FtGW2jQJfU-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261127T190000
 DTEND:20261127T210000
 SUMMARY:小竹小学校 - ラケットテニス
@@ -2461,9 +2461,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1f_SKD37Z5LG9LC8MD8mF
+UID:xVlsUvBvvkhcrFYyHYz5q
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261127T190000
 DTEND:20261127T210000
 SUMMARY:豊玉小学校 - ラケットテニス
@@ -2475,9 +2475,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:J99eeGoiW8NVB-4ecZ83f
+UID:q97op994yrEL7vAaHdn5w
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261127T190000
 DTEND:20261127T210000
 SUMMARY:大泉南小学校 - バレーボール
@@ -2489,9 +2489,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oFhMpCMB2prhjZVQ7MXGl
+UID:0oFgFcH7orEAfII2Ji_QO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261127T190000
 DTEND:20261127T210000
 SUMMARY:関中学校 - バドミントン
@@ -2503,9 +2503,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6zEbF7P7XQhOzqh__8067
+UID:4pcmWDM44HxSjxCcV54aY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261128T190000
 DTEND:20261128T210000
 SUMMARY:早宮小学校 - インディアカ
@@ -2517,9 +2517,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:XKmgnDVkkrmu_cfwPV9XM
+UID:EDOPWXrg3ThciBt5yMiLI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261128T180000
 DTEND:20261128T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -2531,9 +2531,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QuO9UBnt-DJy_7qO5vRtV
+UID:VBnVT16WziWhG1-WprlRO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261128T130000
 DTEND:20261128T150000
 SUMMARY:石神井西小学校 - ラケットテニス
@@ -2545,9 +2545,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:zm9OapJybQrTGeshY3BI1
+UID:Uf3E0jwSkmVQE9iu5jlpF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261128T190000
 DTEND:20261128T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -2559,9 +2559,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Mez6LjzN9uRdHcBPR28kb
+UID:9EIfkFPNJEWBKmepvpOT6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261128T190000
 DTEND:20261128T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -2573,9 +2573,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:zq-vpWiK9ivGE_HAFBmhA
+UID:9wtmwlF9tve8PyOAd4YJx
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261128T190000
 DTEND:20261128T210000
 SUMMARY:橋戸小学校 - 軽スポーツ（卓球・ミニバス）
@@ -2587,9 +2587,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:eaO9s1G6PMie-4Dh4zkOW
+UID:wm2ol_nym5uoaK55JlzCr
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261129T140000
 DTEND:20261129T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 卓球
@@ -2601,9 +2601,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:K3GA9kD1b5LA1No32ykzE
+UID:fI83izLEzHLFNFtCHXIMi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261129T130000
 DTEND:20261129T150000
 SUMMARY:南町小学校 - パドルテニス
@@ -2615,9 +2615,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dRS9_EJK2lNgjU4IS2ivE
+UID:X0nacq1QST-9cmxG3mJ8F
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261129T120000
 DTEND:20261129T140000
 SUMMARY:北町西小学校 - バレーボール
@@ -2629,9 +2629,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:b_z10JVpsqW3r5JI8fNPY
+UID:GQKVnHztuD5JlhyETmS-A
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261129T150000
 DTEND:20261129T170000
 SUMMARY:光和小学校 - 卓球
@@ -2643,9 +2643,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7TfbO9IhBwnMaLd8ual5F
+UID:3ZNr-JkMi3xQHhCwiBDST
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261129T123000
 DTEND:20261129T143000
 SUMMARY:関中学校 - バレーボールお楽しみ会
@@ -2657,9 +2657,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Zh47Zb2A0rCq1eyvG_85F
+UID:siS6RlDJavmSyvqjyisco
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -2671,9 +2671,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Z7Mced0sNKQmBYwTTbNDn
+UID:dbTnuMYuNQEhTQqPnFWl7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T180000
 DTEND:20261130T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -2685,9 +2685,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:k5FXh3oTiAh7wMYfGqySg
+UID:MY9de-qS-25peTDDPdg1E
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T180000
 DTEND:20261130T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -2699,9 +2699,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:54Wq1QdOz3Cxto4cu-Yc3
+UID:qblwW4C9y5EQnZ0BloXLI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:南町小学校 - テニス
@@ -2713,9 +2713,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xkMJMOut_h49McS6RloFE
+UID:uWKFvKXpv3ikM3HysNS0X
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:上石神井北小学校 - ソフトバレーボール
@@ -2727,9 +2727,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dBIGWJdp3gCgqulyzvc4V
+UID:NjoF-FO6A8bABWSu9MJDr
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -2741,9 +2741,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:LXpfbQ7XszKJ7leUhYUZ2
+UID:vg2KoYgNlnjJApa_iPs6L
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -2755,9 +2755,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:NHaSalhyW69n1GrWepNyj
+UID:swV56XyYc4eXeZaoX-SXO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:豊玉中学校 - バドミントン
@@ -2769,9 +2769,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:F40s0zHB22o88s32Xeib_
+UID:stxBHApHlNkAPU3ZNdmZp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -2783,9 +2783,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:u3M-G0HRtm44RRJjtcT0H
+UID:NIu53faU21RgUW9EAO7XL
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -2797,9 +2797,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:d8fJY8BUHE112unelNZP3
+UID:0I26M3cfe9pKA3sPvN9p7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261130T190000
 DTEND:20261130T210000
 SUMMARY:関中学校 - バドミントン
@@ -2811,9 +2811,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GRkPIZ5o5w6YYkQvcWle3
+UID:Ky_wza3w_lFW7KLoONf2f
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:小竹小学校 - バレーボール
@@ -2825,9 +2825,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:YiLwMF3ES17KtNE6z1vvv
+UID:gi0R8x8LR0ClB5Ra3UNM6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -2839,9 +2839,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0JCSj6sf4xkonLJ13rV4Y
+UID:NlVQEnZVk0YwEo0CGU2uj
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T180000
 DTEND:20261201T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -2853,9 +2853,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gcEDLhA5ZWU1-fVnkJ_zW
+UID:FG6RKxaU0HdCJn43LS4fH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T180000
 DTEND:20261201T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -2867,9 +2867,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:o5gM1aoZZXqWYheqI0RoH
+UID:KKvlRfao2-LPNjBXtqyQa
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:南町小学校 - バドミントン
@@ -2881,9 +2881,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Cl_JtW1n9THDt6Vr71lY9
+UID:CWKy0Jxz38Ab3dszeWfpR
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:練馬小学校 - 卓球
@@ -2895,9 +2895,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5NrQhx8OcUkSwRcQtJvwA
+UID:I6LsTRwXgsYEa1XuvIP0q
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:練馬小学校 - ラケットテニス
@@ -2909,9 +2909,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CIgpjxLF2cUxgBrdNHoPa
+UID:sO70my5Vkb5E2i5u5fI1x
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:練馬第三小学校 - 卓球
@@ -2923,9 +2923,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2YGNkLfZZzt8ufWxBltBK
+UID:rP7clBn6p2vRJdsmbNkbD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:光が丘四季の香小学校 - バレーボール
@@ -2937,9 +2937,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tml3aY3wu_2iUmr7vvJRu
+UID:4hvV1h1aH3apqr9eFNWQo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -2951,9 +2951,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:emomEqkZbEcyRpLYTKd6I
+UID:ZT14fbqutKtsUq3ATN1UJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -2965,9 +2965,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1sxUqLeonotyGdWKrIcV1
+UID:iKzY3z-1x7w50rONdx390
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261201T190000
 DTEND:20261201T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -2979,9 +2979,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:w5UxHPPvSIDmZ_UwTJCz5
+UID:vsp6KU5jDu-pfuEplzP81
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:仲町小学校 - バレーボール
@@ -2993,9 +2993,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_oLfAX6R-J5UnrBTv_SQU
+UID:_tYhb0nPXE-b_bIFtyHUj
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:南町小学校 - 卓球
@@ -3007,9 +3007,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JGWQufCSX4C4it9NOZ9kf
+UID:uUuSmsbjX4Qti3-RcgQrg
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:南町小学校 - パドルテニス
@@ -3021,9 +3021,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:EV5rFviFgeY5CdXEASgey
+UID:gATulmVcVzNlpPJ4sBYOu
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:北町西小学校 - ラケットテニス
@@ -3035,9 +3035,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:C6tgd3M1pSZQhcsDHd7Hm
+UID:V01DRsqSMOCBHWr98Ga6_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T183000
 DTEND:20261202T210000
 SUMMARY:豊溪小学校 - バレーボール
@@ -3049,9 +3049,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:t68-5T3NdYWetvmue699b
+UID:1L3WrD_pZvLxbfYwnThl_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T183000
 DTEND:20261202T210000
 SUMMARY:旭町小学校 - バドミントン
@@ -3063,9 +3063,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CPhWAbHo1ZX07ch19JmcT
+UID:bTTFWTDCyZ_FS2ibGxZwv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:春日小学校 - バレーボール
@@ -3077,9 +3077,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ePb_ncwAzCqJp8QT1M2EH
+UID:BxaCJZ8J6vZhYF8ry_69-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:光が丘四季の香小学校 - ラケットテニス
@@ -3091,9 +3091,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ix2kybD9zWy61tnp3g_cv
+UID:EZFeRcie6grHBjWKM0der
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T180000
 DTEND:20261202T200000
 SUMMARY:光が丘春の風小学校 - バスケットボール
@@ -3105,9 +3105,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xDclvqAIP30rtfMqfQbIH
+UID:E2BFi5F4rNHYfRPnNT7Ef
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:光が丘夏の雲小学校 - 軽スポーツ（バドミントン
@@ -3120,9 +3120,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:r3_zasvvjL6SzH2reBmj1
+UID:rk8E501zvGBQzOEkRLt_2
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:石神井小学校 - 卓球
@@ -3134,9 +3134,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GPzb0SQTGle24DsfkjM-B
+UID:Hxmh2D8u6GOib9hzraJVA
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:石神井小学校 - インディアカ
@@ -3148,9 +3148,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_ZRliLQrQX-PwlOXVwAuT
+UID:xGtbR5HIlpXdRUcdUx4jM
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:上石神井北小学校 - バドミントン
@@ -3162,9 +3162,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vl1WyieGlAGy_7TPThiHX
+UID:L2wkM4M7wg5ki6phVkepv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -3176,9 +3176,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:NnXDaczK4csz6QG1OgjLh
+UID:CWJZicH0O2GBraWD9Nj6w
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -3190,9 +3190,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:yMNEHGQpt4a_r4Y6bkxDR
+UID:Pl6DXETfsjicEpI6jsj2l
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -3204,9 +3204,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pnZI1sLdp_U9OO7XkK8_0
+UID:ArXA0XySgRZAzmAwNdSPG
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -3218,9 +3218,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xM_5w5WEN9FDDYw4uyGlc
+UID:7ZX-Bsp6KBuLyPrz_1d9I
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261202T190000
 DTEND:20261202T210000
 SUMMARY:大泉中学校 - 卓球
@@ -3232,9 +3232,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:KHE3kYUbNbwoDgYBD0GRS
+UID:n5jE4Q_wF4osVsz2cxYiA
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:豊玉小学校 - バドミントン
@@ -3246,9 +3246,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:D0_wZlOTVyKjYqDIuqkum
+UID:IhbQtRxaDhd7gilmecBnw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -3260,9 +3260,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ohWcnPtwS4dHmE7LxadLz
+UID:O5rcmmGIe_5JIjh2g3PQQ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:練馬小学校 - 軽スポーツ（卓球・ラケットテニス
@@ -3275,9 +3275,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TVXZENlNttw_DdX6LSWT2
+UID:RdAlpg2LdjnKtT6srigX_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:豊溪小学校 - バドミントン
@@ -3289,9 +3289,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:iX2ytKRGxKI2O7kOGjao5
+UID:5rJdEs8PNqt3pgwqcqYeD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T180000
 DTEND:20261203T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -3303,9 +3303,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qALfldE3eO9QTXiRXYw-N
+UID:cI2bFA-2Ij3zGFT7jSpv4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:光が丘夏の雲小学校 - バドミントン
@@ -3317,9 +3317,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:BhFTec3MDClMiP8g03pzw
+UID:KXLJuzTXlk787c_SursuI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:光が丘夏の雲小学校 - 卓球
@@ -3331,9 +3331,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gNptnZcxjZxxDrQim_i1o
+UID:uEwr1wtWGYvvfXCwL9Ujo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:光が丘秋の陽小学校 - 軽スポーツ（バドミントン
@@ -3346,9 +3346,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lJ1gTOS2oRVfDJLA5tuLv
+UID:kIt1vWTQ-hTtEbAdS1P5h
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:石神井台小学校 - バドミントン
@@ -3360,9 +3360,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OPKmic1ZKkfuyTBTTxOGd
+UID:HgemtLb-aJluUzIGxGyy-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:上石神井北小学校 - 卓球
@@ -3374,9 +3374,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:D1ShMlM_rFmoFOuqPjE5R
+UID:7DZ34zUld27eKHnXsuLyW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:光和小学校 - バドミントン
@@ -3388,9 +3388,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QGc1IZlMCQG6PU0DmS8UT
+UID:3V0dpTz8Bx90XpTzUftt0
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -3402,9 +3402,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JIfD33wViUnPI3SnYEy7P
+UID:KIeFy6q7qY_4c1h2v2Haj
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -3416,9 +3416,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2RaF54E1vVFPAWl1KPosL
+UID:Lczol4iekgo7MV6B45Cs4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261203T190000
 DTEND:20261203T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -3430,9 +3430,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vVjTG1_jWePvNTAOwVOiZ
+UID:Ms_zvEj2xvOgqlByZzkwU
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:小竹小学校 - ラケットテニス
@@ -3444,9 +3444,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:XhPNSvR5DhHlRKP5ShbM5
+UID:jNGHnupqPU-17siEiBFwO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:豊玉小学校 - ラケットテニス
@@ -3458,9 +3458,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Wm1iIMLrbFiI3kbt63RMr
+UID:Y_ywmAnFcEJlLVU2s_1fV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:早宮小学校 - キャッチバレー
@@ -3472,9 +3472,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nrN_qtLYB_Glmcnp8oQ1d
+UID:7OIEnGw0LJ8cII_yHVIgy
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:開進第四小学校 - バドミントン
@@ -3486,9 +3486,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:mQjGk4O-f90tv4TxIMZk8
+UID:IX8ggiL0wG-PgOf84vO1Y
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:仲町小学校 - ラケットテニス
@@ -3500,9 +3500,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:x7CQHkzBBQX22Hy_l4qq-
+UID:LxzPQPIpSEMNurz1dGjRw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:北町西小学校 - 軽スポーツ（卓球・ラケットテニ
@@ -3515,9 +3515,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fdLMehFiPCRHp1hoiCcEN
+UID:5RIKyb2rwHQ5u2gQHoM9n
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:練馬第三小学校 - バレーボール
@@ -3529,9 +3529,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:k7sFKeR4QklJvu7EEZftt
+UID:JbX8XwSeLQxCMb7KWmBAN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:春日小学校 - バドミントン
@@ -3543,9 +3543,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:XqgWhIBrZ0ka2Drk6LmHw
+UID:n6pYQss3GY5NdXPTBu_eV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:光が丘四季の香小学校 - 卓球
@@ -3557,9 +3557,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fbTFov5WK2KfNBn9CACEn
+UID:H2FVLqixrltUu1SKy-d3X
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:大泉南小学校 - バレーボール
@@ -3571,9 +3571,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:L1OdfrWeeHj6vmNTjZmLi
+UID:uCb3D3h3nLHeA_T4eURV6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:関中学校 - バドミントン
@@ -3585,9 +3585,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:siwTsvcwbtZeXtppCsaEU
+UID:7pKEw79fPPrXWY9inkalp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T180000
 DTEND:20261205T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -3599,9 +3599,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:S5PNe5r997gwkKF1o5-D2
+UID:0FUnLjnHTLeoz-iDq--aY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T130000
 DTEND:20261205T150000
 SUMMARY:石神井西小学校 - ラケットテニス
@@ -3613,9 +3613,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:n9orXkvqAFZq0vBrJKQwK
+UID:PpVvd4ab0KdhitG15o-aN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T190000
 DTEND:20261205T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -3627,9 +3627,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:X_RfkGM3LPDs3elTG8uC7
+UID:DuJ5R72cAniS53irCpbgF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T190000
 DTEND:20261205T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -3641,9 +3641,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8KP8P4wiSAjl4LZyuB9e-
+UID:c1i2UCItDf-4iGx911eav
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T183000
 DTEND:20261205T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -3655,9 +3655,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:MgKIuJLs5WVkHEl3MapDM
+UID:F315dJBWddmg_PdNvn6T-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T190000
 DTEND:20261205T210000
 SUMMARY:橋戸小学校 - ミニバスケット
@@ -3669,9 +3669,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4uElFJOyCRuYXsADIsMIZ
+UID:1bNDeQRMKBmOLD4qDAEEY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261205T190000
 DTEND:20261205T210000
 SUMMARY:豊玉中学校 - フットサル
@@ -3683,9 +3683,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CJesjD5zzU1JAbqAcVLMD
+UID:L0kUbi7xeyuftbq3AeEX2
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261206T140000
 DTEND:20261206T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 硬式テニス
@@ -3697,9 +3697,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:NRvnnQJ2L387skpQBPKDU
+UID:wQf80jmcxI0NYe1YE127S
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261206T120000
 DTEND:20261206T140000
 SUMMARY:北町西小学校 - バレーボール
@@ -3711,9 +3711,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:wJZAhHJEO1SJ-M5w9gEDo
+UID:H-NBtIa47M04xXASgJ241
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261206T140000
 DTEND:20261206T160000
 SUMMARY:石神井小学校 - ラケットテニス
@@ -3725,9 +3725,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cFGGVXzchzgnkq-Y52zua
+UID:ko6ECC1syGF2hgN5qLjFf
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261206T100000
 DTEND:20261206T120000
 SUMMARY:石神井西小学校 - バドミントン
@@ -3739,9 +3739,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:KPhrCKG6c1ptEdT27684l
+UID:ELtnvuWzCyzgi0kMcWkky
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261206T150000
 DTEND:20261206T170000
 SUMMARY:光和小学校 - 卓球
@@ -3753,9 +3753,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:__nNc05TpO4TrR1r8k3aa
+UID:hQtHX4_iCkWYPdI-wu_sV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -3767,9 +3767,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fplhoXHk-aZjsgkrjXe2s
+UID:S1b0bdaTJdEPl0ex3v2nh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:早宮小学校 - バレーボール
@@ -3781,9 +3781,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SuDAL2RfNjZBpMqXV4CxN
+UID:Lc9d8YBYI-6ox34T8FJes
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T180000
 DTEND:20261207T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -3795,9 +3795,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:YcihZBlUm5uNlzGX52gCH
+UID:lywG7hUZw2oFTprM8KJHg
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T180000
 DTEND:20261207T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -3809,9 +3809,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OVwLBsK-SgeondCWZG48H
+UID:hb6J4h6jmNEsAtFvn2ZBu
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:春日小学校 - ボッチャ
@@ -3823,9 +3823,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Ylk0T0iY1SxGaICikhf4h
+UID:hY2BtcVqiYwIHbvwvrI6j
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:春日小学校 - 卓球
@@ -3837,9 +3837,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:66jjQakgJ4HZRRmyKrrVF
+UID:DFjZZFQLvvJEGF9FerOMh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:光が丘秋の陽小学校 - 卓球
@@ -3851,9 +3851,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:krjYa3nqqwNJlEbP22X44
+UID:QYaK3dpcNOT2n-eoZTeHi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:石神井小学校 - バドミントン
@@ -3865,9 +3865,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Xtfbvf0hM1YdL097I7rnV
+UID:QbYEp8QRlcFClAVLFg5JM
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:上石神井北小学校 - ソフトバレーボール
@@ -3879,9 +3879,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2pejxgp4yyYWWyy8f-94Z
+UID:1zb4XMus2MbVci168nrwr
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -3893,9 +3893,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:P_B7A7wuQVbGr3Ph0GOly
+UID:aFXcJe1dHI2XSxSlkr3Ev
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -3907,9 +3907,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TNoZZ-MvKRp7pB6D5tT6n
+UID:8NtA0FwHdB9_iZJc6BqBM
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:豊玉中学校 - バドミントン
@@ -3921,9 +3921,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jguVwGNHilcLUrJzImmTP
+UID:iXUPZGHyHPgbVFMdROquW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -3935,9 +3935,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SOsRffb36mwwtbJas4Oh8
+UID:uV4-3E3sjcXu7Lbk6qT-Y
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -3949,9 +3949,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:n89fcsMrThjM4DMBJ_mYe
+UID:tj9I5J-5KF5d6spxS5pk7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:関中学校 - バドミントン
@@ -3963,9 +3963,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rlMrrYHCIPTP-3-xQjxvp
+UID:2woVZcOPrLCpf8fpsIdfF
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:小竹小学校 - バレーボール
@@ -3977,9 +3977,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ROsqfnhK_sswQ0RTPRPbr
+UID:z5jBGC5RDuNujAQJJYYto
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -3991,9 +3991,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:LA2dMKu4F2-9AQuZvwYl7
+UID:Hm-Xl2xqdzBR-h7U_0rMh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T180000
 DTEND:20261208T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -4005,9 +4005,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tBRmW7y_cnPgecn0M19HZ
+UID:3BbPFdaP3XdF3rE0-DMH7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T180000
 DTEND:20261208T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -4019,9 +4019,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dNeHKB1xe6w-2q6_0VHDw
+UID:MOl76rgw-mctLohdQFarV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:開進第四小学校 - ラケットテニス
@@ -4033,9 +4033,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Q1Vv712HrO020Cwr1WAOd
+UID:ma1SN6uML3kem_BBmxAa7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:練馬小学校 - 卓球
@@ -4047,9 +4047,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7OAuYGSIGBaGxfwKmKFnI
+UID:N-aqOnWZHHr6rKXoZmx2S
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:練馬小学校 - ラケットテニス
@@ -4061,9 +4061,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:IzMLMXBHb1mWLrm4gDLpl
+UID:g54M6lObNegRuiguHZ_SK
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:練馬第三小学校 - 卓球
@@ -4075,9 +4075,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DXsS4p2OeluXTUEdcsEfj
+UID:dS6seL_Aww8Vox7A-aYne
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:光が丘四季の香小学校 - バレーボール
@@ -4089,9 +4089,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ohTN4b7vZ7ns-ePvGfNo8
+UID:TmlARUnvPwyazc5sVjTQS
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:大泉第一小学校 - バレーボール
@@ -4103,9 +4103,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:WuH3ofdKr8sLkVjFWjDjw
+UID:ZwRVpSgM65FeC5TkExh66
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -4117,9 +4117,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tNk7b0Y4WUm44U5OuqW60
+UID:sOsBtip5TmpsNH0OtGgMZ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -4131,9 +4131,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:o4rSj_HEW6BjYQFRuFqdm
+UID:IVgnFsC53vDzucSFoVGXO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261208T190000
 DTEND:20261208T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -4145,9 +4145,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:K-rtolZsrfKWh_-Aqm0aS
+UID:TJfOhvJXwZP2X4h5bmJ9B
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:早宮小学校 - バドミントン
@@ -4159,9 +4159,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oe4joJp8EtArqZ75uwCaO
+UID:w4nf0AtYxgwBGfKFuokIO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:仲町小学校 - バレーボール
@@ -4173,9 +4173,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ZIpsFDsfHUhvKpOovRis-
+UID:AhJQ46V_PXPeKPV85OY_c
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:南町小学校 - 卓球
@@ -4187,9 +4187,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Ntjm3YiEyUg9DxTFJpGB8
+UID:DQJjY2PUJBPc5ETLKDv5R
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:北町西小学校 - ラケットテニス
@@ -4201,9 +4201,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:LP25K4qSbVKZjcih0o3ec
+UID:VWOcIlvtwxH2TlBJEntgI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T183000
 DTEND:20261209T210000
 SUMMARY:旭町小学校 - バドミントン
@@ -4215,9 +4215,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8-iQuO6msvUQ_l-VZhhB7
+UID:jpCAjaiV-pzGEf3uctzVO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:春日小学校 - バレーボール
@@ -4229,9 +4229,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SeMm6c6u-VNYf0Ew0Ssz1
+UID:h4oXIftI_11WBuryDUBDW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:光が丘四季の香小学校 - ラケットテニス
@@ -4243,9 +4243,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:g49T8SfJJny050UHDOr9V
+UID:WL-JsCFjJJbBFYyl1s3Bi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T180000
 DTEND:20261209T200000
 SUMMARY:光が丘春の風小学校 - バスケットボール
@@ -4257,9 +4257,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QVLnSZe4Hc_Aa5Gc822ZE
+UID:URTWffeLrRr5mYZtLq9T5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:光が丘夏の雲小学校 - 軽スポーツ（バドミントン
@@ -4272,9 +4272,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DiwRppnE_faLQ4XnesV7k
+UID:EOOYYl2tpO0jxM8oXh7la
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:石神井小学校 - 卓球
@@ -4286,9 +4286,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:O0Wf9vV29ai82tmRvCKZy
+UID:MDLhT9dqTjDhernaQ_hsj
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:石神井小学校 - インディアカ
@@ -4300,9 +4300,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Xi6RkEvLASdPtEQodfPL1
+UID:14tu0T_rZy191d6Wdvuhb
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:上石神井北小学校 - バドミントン
@@ -4314,9 +4314,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jHx_WO4waYdnAEllgGDaL
+UID:jjNcCWLcIy9NH59WEoutx
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -4328,9 +4328,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oPP4qO6xYAume_Crp3FIJ
+UID:44CpZCU2FZ3Fl_MI59Bqw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -4342,9 +4342,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nUg4wrOorxSDevMH0iB7s
+UID:LuvrtvsqDwa4QMgAukWYZ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -4356,9 +4356,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VGAz_VCBV85X0V17cy5oZ
+UID:r7aMKtJNOCgSFJ437AvXy
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -4370,9 +4370,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VgIYOBrzMSpe6JGNjSB18
+UID:93P4wIoc90wFFyKkTGRlc
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261209T190000
 DTEND:20261209T210000
 SUMMARY:大泉中学校 - 卓球
@@ -4384,9 +4384,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1Nu2YD3KyuN0sjc3PC5cl
+UID:QN553L3-4IU4oukL3VDru
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:豊玉小学校 - バドミントン
@@ -4398,9 +4398,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:UNy3Vr93HtGAd1Y0-OuGy
+UID:-Y8qSFVeucveYkkm9xXKE
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -4412,9 +4412,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ki-U88m9PPQ7v_J7jxRE1
+UID:qzcRycOAAru2dLG1XcX07
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:練馬小学校 - 軽スポーツ（卓球・ラケットテニス
@@ -4427,9 +4427,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:msm90t9vVI7OAL_vNurux
+UID:YP0Dubc9A64yjyfnTCE1w
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T180000
 DTEND:20261210T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -4441,9 +4441,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JEYREDb2L4LGywSvaeM4e
+UID:KOx35MaFh_Hyl5B8Nm9gQ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:光が丘夏の雲小学校 - バドミントン
@@ -4455,9 +4455,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SNAcdT4dehf0tzmcyUhx2
+UID:bFHaYZmAcNdp5LBQpjtZn
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:光が丘夏の雲小学校 - 卓球
@@ -4469,9 +4469,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:v_bAXIVLLaGIBLgWOYbRn
+UID:wkmJ6nbzZpavf3NgBR7Lp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:光が丘秋の陽小学校 - 軽スポーツ（バドミントン
@@ -4484,9 +4484,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0lXB4sZbmvCX6NfJrvNwi
+UID:Ubs9djh4dpKuD9HNlasdL
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:石神井台小学校 - バドミントン
@@ -4498,9 +4498,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vUklqR5DrSQFiHzkWBNdQ
+UID:kikZG7w9SW4e6QpnwZTYU
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:上石神井北小学校 - 卓球
@@ -4512,9 +4512,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0yaxQ0-9nstQFdc5RK0ww
+UID:Rbni_wCUgW_nOdcDgwZHU
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:光和小学校 - バドミントン
@@ -4526,9 +4526,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jiesd_Rielg1GFqWFjc-7
+UID:rAZG4_LzZzTMeRj9JX5hV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:大泉第一小学校 - 卓球
@@ -4540,9 +4540,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:76ySqABUqCYkdkC46wVLX
+UID:acRX5VVrKqP53Zbjr_r2N
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:大泉第一小学校 - バドミントン
@@ -4554,9 +4554,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Ji4_FVArjYNR75AOntgB-
+UID:p-SX8j7M0A8g0mgNKWfxp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -4568,9 +4568,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:a9uQYZCs98x4NUltXiuOV
+UID:z1lTQ334YAZaPGjoz5TZw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -4582,9 +4582,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CrKWsCFnKuwjAfUpqVMMy
+UID:QSkTAaYsM47TBlRgxSw4b
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -4596,9 +4596,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OGAFHtKsfrHHOX8sdQsOj
+UID:uC_lOgy8HMgEFMOm_L9Vi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:小竹小学校 - ラケットテニス
@@ -4610,9 +4610,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0HrcmlJiEj02ONrMXhZ0q
+UID:iHIDfF-ZGcqC-TfMwcESd
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:豊玉小学校 - ラケットテニス
@@ -4624,9 +4624,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:NtuUeSnk_fhp-h-qD1Nsb
+UID:d7n81MRlicW9qNY-nb_AI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:開進第四小学校 - バドミントン
@@ -4638,9 +4638,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:J_KMnxALN-_hhO1BZxH3z
+UID:rrS7hQ2rMTCo1Mmgh7-sP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:仲町小学校 - ラケットテニス
@@ -4652,9 +4652,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Z-wdcv4awxnQp2qUq8GqJ
+UID:fXhq2FVxO2g6PHAS-Z7y_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:北町西小学校 - 軽スポーツ（卓球・ラケットテニ
@@ -4667,9 +4667,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1xTscA46-UMV5iS2xrIve
+UID:2zQ1k1Oo2MRai-M3C4dLV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:練馬第三小学校 - バレーボール
@@ -4681,9 +4681,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jHNqO62RoKxcI-QZQvWen
+UID:ZlFfmfagFXWNE7s4PiOk_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:春日小学校 - バドミントン
@@ -4695,9 +4695,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HKdTsHQR6utgf9GMda7JY
+UID:OdegX7pexS00K4nwEGLZb
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:光が丘四季の香小学校 - 卓球
@@ -4709,9 +4709,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2aWKGTsnGdL4B6NeJbOfR
+UID:nP9ZtzMNzEjpTAodB7Wrl
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:大泉南小学校 - バレーボール
@@ -4723,9 +4723,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:khJhJIuFGOiucJSVFJtqc
+UID:N67C5a1xFYpBVPr9XN5R1
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:関中学校 - バドミントン
@@ -4737,9 +4737,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0A-1QAIj0hFGlI7vW3an-
+UID:bBzRPGIMobn-OgTFH1mGr
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261212T180000
 DTEND:20261212T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -4751,9 +4751,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:bAe8e53Lh860cRLbuFuix
+UID:cjc0ear9hE4G1oDIJ8i4P
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261212T130000
 DTEND:20261212T150000
 SUMMARY:石神井西小学校 - ラケットテニス
@@ -4765,9 +4765,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:igrh0jkfrQx8MVWLfUyrF
+UID:xSiDFPv1Nk8LaI-bt1nLJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261212T190000
 DTEND:20261212T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -4779,9 +4779,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pFcvo6RwHxo6HJhlWG7iY
+UID:dC8nBwVj7hjiUTulYr_2y
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261212T190000
 DTEND:20261212T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -4793,9 +4793,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JcbjziWJY7hx2Bb-vRgqy
+UID:RqvEslcgERwFu6OX2UpDw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261212T183000
 DTEND:20261212T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -4807,9 +4807,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:sFls94DGGJXIcomyvnFD1
+UID:yBliIu4qHzQf9w_gwBd51
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261212T190000
 DTEND:20261212T210000
 SUMMARY:橋戸小学校 - ミニバスケット
@@ -4821,9 +4821,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ZmrDtuPTHOVPNVFshDmFd
+UID:V0k6Q6TY_oExml371RNz3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261213T140000
 DTEND:20261213T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 卓球
@@ -4835,9 +4835,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jMTqT2FK0nbr2JWCmeQW0
+UID:cRIooOxRZLirqVSQ0BzrR
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261213T173000
 DTEND:20261213T200000
 SUMMARY:開進第一小学校 - ミニバスケット
@@ -4849,9 +4849,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:16lEqPdy_UVhh9F-eXQMg
+UID:ahv6CsAdQzFz0xqh8hFsw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261213T173000
 DTEND:20261213T200000
 SUMMARY:開進第一小学校 - バドミントン
@@ -4863,9 +4863,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rGK3elEA8diBxxkcgF6Wy
+UID:5K8VWsyRBYGLxp06Xufru
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261213T120000
 DTEND:20261213T140000
 SUMMARY:北町西小学校 - バレーボール
@@ -4877,9 +4877,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ljrS33vfebOnElFMh5jSJ
+UID:5vxATLw0lkPOI46aj350_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261213T140000
 DTEND:20261213T160000
 SUMMARY:石神井小学校 - ラケットテニス
@@ -4891,9 +4891,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Mr88cdFy6I3_u-Fuiwj38
+UID:Sc09oGhqc6K2SrfuX6oL2
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261213T123000
 DTEND:20261213T143000
 SUMMARY:関中学校 - バレーボール
@@ -4905,9 +4905,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nRI4ptMIDPMlsw9kkjKA-
+UID:cW4BTVOj9ffvwzldPRjI7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -4919,9 +4919,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:LFloHgv5A4eIIG1ZpQ-8f
+UID:MoqCEZc2ALWNVd05vfNca
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:早宮小学校 - キャッチバレー
@@ -4933,9 +4933,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3G0vWwWeELjPUSPHEx3zX
+UID:MFJucCKDlkJ9H5NEnEyrk
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T180000
 DTEND:20261214T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -4947,9 +4947,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fiM6eLcLwxDcQ1t4k18fO
+UID:i5tzdf7hkRsA1k0zAe_OZ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T180000
 DTEND:20261214T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -4961,9 +4961,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pruQMFLed8dwac7H6GHLB
+UID:wFFqbyP7BY1PbRiCLl4u7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T183000
 DTEND:20261214T210000
 SUMMARY:旭町小学校 - 卓球
@@ -4975,9 +4975,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:mJbVTW7y-0nwHGDs5cBQZ
+UID:ryaxC7WvAdNONAfJLhHca
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:春日小学校 - ボッチャ
@@ -4989,9 +4989,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oZjGtvwWkbm8JpdvDm9oW
+UID:QJGzn_aMdiIt7Smz9xaHo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:春日小学校 - 卓球
@@ -5003,9 +5003,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:LbEFcC0CvA349MsLXyO42
+UID:TIA1zgnx8FR5c-G6GUn2l
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:光が丘秋の陽小学校 - 卓球
@@ -5017,9 +5017,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HxNDmWKabKpxuielWa6p7
+UID:2EfXXSzRzwgu9CU2Mtoqn
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:石神井小学校 - バドミントン
@@ -5031,9 +5031,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:sH86DXVDbhD7tt1EbOBJG
+UID:vIYmSkyhMpcmzYremKg89
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:上石神井北小学校 - ソフトバレーボール
@@ -5045,9 +5045,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fmqVxZIRtODmT2YjCTjH5
+UID:W5Gc1WyksLoKDq_5OC0_F
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -5059,9 +5059,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vsv5yxIV2hdZ2xjQMAyul
+UID:SFKrcnNuXRTfQe5zTKOKU
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -5073,9 +5073,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:29wv73Gu3t6E9UdGWgqcx
+UID:nZnFO07gxoAElf-xs6nVP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:豊玉中学校 - バドミントン
@@ -5087,9 +5087,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TQNM27o2m4L2by6oTpjID
+UID:O-dAsfNrnLAQ8thPnePhO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -5101,9 +5101,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2iQjD4h85S6tmolfSFN5f
+UID:xjJEqTT-vBTvfR8yjgnJ8
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -5115,9 +5115,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:zqRtnkT3QfRx3ZqUspiLN
+UID:ojZdRSyueeJWgE4Rv8rLX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:関中学校 - バドミントン
@@ -5129,9 +5129,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:yAXYHYY3kYtfCooyj9sLI
+UID:evwMBRyjpEub2AcvPVc4o
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -5143,9 +5143,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:sNJsL8uIMdIKkCw23Ci2b
+UID:GCG18uVdpaXAxsJvMpDdK
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T180000
 DTEND:20261215T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -5157,9 +5157,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cjtoPiOCPLK3QpE8n23LW
+UID:iDS-OTsTcWFIdASnCsOES
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T180000
 DTEND:20261215T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -5171,9 +5171,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rbB2NwbGuWs30GFx4HaMX
+UID:6gE3DGlXGHp65EgNHbMJP
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:開進第四小学校 - ラケットテニス
@@ -5185,9 +5185,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fND47vI-drTbpHT8-n6Ys
+UID:P1HADIiBvi0JKU244oJcH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:練馬小学校 - 卓球
@@ -5199,9 +5199,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ffenOGSGL_zEqukJjTdya
+UID:QuyDzZC7NteCMfySRNSZD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:練馬小学校 - ラケットテニス
@@ -5213,9 +5213,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aBZbAezYTnmKW151TzTV_
+UID:ZgYvc65f_f3ijDVqKNxah
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:練馬第三小学校 - 卓球
@@ -5227,9 +5227,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Cz9vaMf7hB08IhaC4WX1V
+UID:rJguLWdQdO6uLpT6B6et8
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:光が丘四季の香小学校 - バレーボール
@@ -5241,9 +5241,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:YFrdMdjO_5yIaVqSkM1ek
+UID:VZx_cjTCyY7pPwjSlrncT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:大泉第一小学校 - バレーボール
@@ -5255,9 +5255,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xGT0qBvZqQxSdxNnFxmiF
+UID:WCNQRcBN_LKLbaW4RdmlN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -5269,9 +5269,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oITlcdu8N61GnlH-FosHy
+UID:WHDJhqGNxtmCwHD49RW7o
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -5283,9 +5283,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Z_qjTO_9GOL9oTEmOLOyX
+UID:wLAOn9GHQMyHhk0IZS94J
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261215T190000
 DTEND:20261215T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -5297,9 +5297,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0xeU9JK7LvCdoeEcGXf_Y
+UID:gm9hf0Pq4T1cFIepnwMFy
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:仲町小学校 - バレーボール
@@ -5311,9 +5311,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5LLz87dHhgO8p1z_eo4RZ
+UID:szA5BQwCNLjPg4e-4A0c7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:南町小学校 - 卓球
@@ -5325,9 +5325,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cqUSD6Lm9ltUYn5mSsxVC
+UID:X7SdStE-bRh7zK2yQ6i90
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:南町小学校 - パドルテニス
@@ -5339,9 +5339,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:m48SPSitX5RFz379e76XO
+UID:qnsAZLghwqBzzH4HsMYxO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:北町西小学校 - ラケットテニス
@@ -5353,9 +5353,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:y2rO1tn0N6KFOi3TGxj8l
+UID:MtcDo1eS0QuyGgiZ6EhW-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T183000
 DTEND:20261216T210000
 SUMMARY:豊溪小学校 - バレーボール
@@ -5367,9 +5367,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:-SL8lcz9Q51Eh6hNKYbfC
+UID:_kG7nj-g2a3iovB6R1y8h
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T183000
 DTEND:20261216T210000
 SUMMARY:旭町小学校 - バドミントン
@@ -5381,9 +5381,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:eX-hgX5haRg19nNVHrTEE
+UID:f5oBR8mKvzLH6d5YXUx89
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:春日小学校 - バレーボール
@@ -5395,9 +5395,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nwvyaJs_rYPZP3LjrLNeF
+UID:urzLUIb38SdVnCiZtg_Di
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:光が丘四季の香小学校 - ラケットテニス
@@ -5409,9 +5409,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:p6RxvLCpeR14MgyZOkg85
+UID:wzgwHvQLREIAGwK5HFnnm
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T180000
 DTEND:20261216T200000
 SUMMARY:光が丘春の風小学校 - バスケットボール
@@ -5423,9 +5423,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:v9EFFVsfsoCafhwCsX6Bq
+UID:jDlYewmmmr8gY2cL5huXD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:光が丘夏の雲小学校 - 軽スポーツ（バドミントン
@@ -5438,9 +5438,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7OVrjwlvFPKnYNY8CkEYj
+UID:0kD6OKA6wlDozLvpfD5op
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:石神井小学校 - 卓球
@@ -5452,9 +5452,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Lx5MJxCVcjsvInkAMMOpl
+UID:a4Wen6iN10m85CcUdWVQ4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:石神井小学校 - インディアカ
@@ -5466,9 +5466,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HhqQwcX-kyvwyY7qcb7MV
+UID:2fJX_mMTzFUHSc84GCGHi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:大泉西小学校 - 卓球
@@ -5480,9 +5480,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cZWMoSy1xK7fiJb0GCWcH
+UID:gwpaFD1pLHdosV8WztaZ8
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -5494,9 +5494,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:MVblzuNk6A8WGLCi-j0Mu
+UID:6gWhR9MXaHrePR37-5XY_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -5508,9 +5508,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gzBUzlEpUuhtGC1OtEA3r
+UID:3hc29U18TXj8m2DWjUw7e
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -5522,9 +5522,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DjftfNkfOh4ibzRn1wbfT
+UID:qSWSCqcOk_1DnPyagPC73
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -5536,9 +5536,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VkLsRsn0_Juev-jEUhwvU
+UID:Lniu3iwuhHw4xgj6-1EC7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261216T190000
 DTEND:20261216T210000
 SUMMARY:大泉中学校 - 卓球
@@ -5550,9 +5550,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JeIH-MfAjgdOA52p1rNNY
+UID:JpW5lWNeHu-yRMKlgFBvY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:豊玉小学校 - バドミントン
@@ -5564,9 +5564,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3yXSph6L86f6PoK6kG4Ah
+UID:uNOcPLjkdgcTWrpU4JdSV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:豊玉東小学校 - バドミントン
@@ -5578,9 +5578,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ZQ6UoTCXk-yHLfSqEIJ1p
+UID:6CNGv_ykr37dBCd2eKTB8
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -5592,9 +5592,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2QAKNC4_SatZLx4f8rcXB
+UID:eoJd0B9fD8GyqLThZh48e
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:練馬小学校 - 軽スポーツ（卓球・ラケットテニス
@@ -5607,9 +5607,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_LYgtQjuv6nTRuBn7LDvr
+UID:m0SqAOqL_6Jj5j_L1NYem
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:豊溪小学校 - バドミントン
@@ -5621,9 +5621,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nnopnibU2wbsJIp7d9BeI
+UID:2Eb4K1R4_fx_hSokch97j
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T180000
 DTEND:20261217T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -5635,9 +5635,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:9hmtKWMcNHohFvzaQjPX8
+UID:ujVmvvXGjqk-ehcXd65RO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:光が丘夏の雲小学校 - バドミントン
@@ -5649,9 +5649,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:PSikcDIbrLXDoXBUQ8KmC
+UID:uV16QOudRhbKrtlVwIwNb
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:光が丘夏の雲小学校 - 卓球
@@ -5663,9 +5663,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:A862uYnbOpobXrxM-qJeF
+UID:g_BsCsNowLZG3HiNPGN-T
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:光が丘秋の陽小学校 - 軽スポーツ（バドミントン
@@ -5678,9 +5678,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Pyn5o1dbzvZvDxRLSRaFm
+UID:WQ_1VgjCVj2H-RsZ3lSkQ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:石神井台小学校 - バドミントン
@@ -5692,9 +5692,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_z8KNlVX7ddL3OdlzZTw6
+UID:-kE6sin1Xhcrf0A8lxeYN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:上石神井北小学校 - 卓球
@@ -5706,9 +5706,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6eH4uDSFZFVz6rlEh9KFR
+UID:uHneOtRrdOPGvdUUsxezz
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:光和小学校 - バドミントン
@@ -5720,9 +5720,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:t9zD9V5c8asUEwf6dd_Fm
+UID:i0fIVE4KPiEWaL-b8Dnzw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:大泉第一小学校 - 卓球
@@ -5734,9 +5734,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:kSwifa2ZEtM1uU52UKa-_
+UID:K2K-2Qu1B6tFlu-BHAYeX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:大泉第一小学校 - バドミントン
@@ -5748,9 +5748,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:25O2A-nXXBk331JA9-UnC
+UID:apa_C3VPmNJ1FskanwP4E
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -5762,9 +5762,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:n8j6mXbqzdLDjGu6CfvBb
+UID:v5-gMIieYfRVloR67_mvW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -5776,9 +5776,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:9jWgN9kPZSyr7HzTCIzW8
+UID:DJdjp028Q-lXWWkGLMu35
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -5790,9 +5790,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:x-k-gGTPAS2cgxWImw9I1
+UID:BA2l968Kv4a_RQofilQLR
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:小竹小学校 - ラケットテニス
@@ -5804,9 +5804,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QyFMgLfEKjal3MigbOB8R
+UID:Wo5HCfuUoyn6FUt6vuoG4
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:早宮小学校 - キャッチバレー
@@ -5818,9 +5818,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:VpvQUA8f23KwrI06hY393
+UID:UcFp-WQfxwAjoEtfg1Mca
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:開進第四小学校 - バドミントン
@@ -5832,9 +5832,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Mpc0fUPjE_d0kbhFEAtL8
+UID:AQKWez22lUihaKBzlXsTJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:仲町小学校 - ラケットテニス
@@ -5846,9 +5846,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HNjxFMYA_lCF4MbB_Wgwb
+UID:0B7uIJZXWwPbx9pd81D0F
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:北町西小学校 - 軽スポーツ（卓球・ラケットテニ
@@ -5861,9 +5861,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CBAGhCtY5lIiHdh-yfOjs
+UID:emnLgTx0xQAgHnoMsek_F
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:練馬第三小学校 - バレーボール
@@ -5875,9 +5875,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qZa8S-XhEJl47EHfx74D8
+UID:jMTN1j6JYzhg-vhpl5_4r
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:春日小学校 - バドミントン
@@ -5889,9 +5889,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vsMljos2phTF92k620XRo
+UID:6J-AHdBMVLuRd0R8xjYLA
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:光が丘四季の香小学校 - 卓球
@@ -5903,9 +5903,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:RY-iZ4aWqn7YU7C3kAabV
+UID:X5qZ_ZolmJ9dQxklmcq9b
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:大泉南小学校 - バレーボール
@@ -5917,9 +5917,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cdDt9QM3BmEwqznHdDSXH
+UID:u2eIfA30P24EQfZ3e_pt-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:関中学校 - バドミントン
@@ -5931,9 +5931,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_yxuohXsM6HZVezFAOWdD
+UID:fdHHJqiLP0JigW2H5gy66
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:早宮小学校 - インディアカ
@@ -5945,9 +5945,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:psFgmD41Uyo0N4k8hmiwI
+UID:AcTG5rc2H7JpnWZ28OweD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T180000
 DTEND:20261219T210000
 SUMMARY:旭町小学校 - ミニテニス
@@ -5959,9 +5959,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jtiZR9zYyeGsAWB3U239Q
+UID:wjNJYqtlJmWWYuU3_mneZ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T180000
 DTEND:20261219T200000
 SUMMARY:光が丘春の風小学校 - バドミントン
@@ -5973,9 +5973,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nvIyObFTs1vFZYs0wdMwH
+UID:CgvvoTzImVqbYc3d12vAx
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T130000
 DTEND:20261219T150000
 SUMMARY:石神井西小学校 - ラケットテニス
@@ -5987,9 +5987,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4je8z9t4uCMUoTEKgRqb-
+UID:mQ3O27lirHFsF2F5GsR2V
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -6001,9 +6001,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:MaLLv-W0eSSCmiNIuaU8u
+UID:7YlnlqsSU3gZwyVa_pZuv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -6015,9 +6015,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:U91-rl8rTBy_aBC8MwoMS
+UID:QgmYLokq01eVkyPcSyifR
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T140000
 DTEND:20261219T160000
 SUMMARY:大泉西小学校 - バレーボール
@@ -6029,9 +6029,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:73TXis4epAskObTzK2IBg
+UID:nTr7_p14bKeiHvud0uBST
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T183000
 DTEND:20261219T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -6043,9 +6043,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:WiPMk3tXk926n8Nk1evv5
+UID:0IVwGqGof2lBkI0FcQJZM
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:橋戸小学校 - ミニバスケット
@@ -6057,9 +6057,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ErIe2-RZLUHepouOJc-jc
+UID:gQ0A8s_pHwskmgAuT_oyN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:豊玉中学校 - フットサル
@@ -6071,9 +6071,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:_kFs9Z-eLK5g_ZEXE9HVh
+UID:1FSvlJGyONlqygDYQzjn6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261220T140000
 DTEND:20261220T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 硬式テニス
@@ -6085,9 +6085,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qrz43MTMecK1GpbBuAF4V
+UID:3MzFdvq01_komTtAGX8rd
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261220T130000
 DTEND:20261220T150000
 SUMMARY:南町小学校 - パドルテニス
@@ -6099,9 +6099,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:KTlmSvQdhq_ETy4Usc1rk
+UID:3M6z4BqsaKibBENRU9p_T
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261220T120000
 DTEND:20261220T140000
 SUMMARY:北町西小学校 - バレーボール
@@ -6113,9 +6113,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cWxaTQwxPxKB0Y8hXL-lU
+UID:LbBpmEbMT752tJIa-CfGo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261220T140000
 DTEND:20261220T160000
 SUMMARY:石神井小学校 - ラケットテニス
@@ -6127,9 +6127,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CSiL-tRp98-GpALG6YmLU
+UID:puTqk3S3M66-1u64koSh5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261220T100000
 DTEND:20261220T120000
 SUMMARY:石神井西小学校 - バドミントン
@@ -6141,9 +6141,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pg_Cfj1CLH7LW-3whzksM
+UID:7eedEOAMD8O1mm1GJ435h
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -6155,9 +6155,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:44knbNsuaHx5eOf3Jo5MN
+UID:vi_9-0GoJwSGBkhayHrxv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:早宮小学校 - バレーボール
@@ -6169,9 +6169,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TilTXpKHdJyr1qCKlCelu
+UID:zA_G5k5V-Hc0G08-qM1v_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T180000
 DTEND:20261221T203000
 SUMMARY:開進第一小学校 - キャッチバレー
@@ -6183,9 +6183,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7l1pctlolqcYLBaj45SfX
+UID:zKvdvBOb_eWZdGcEX6IVD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T180000
 DTEND:20261221T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -6197,9 +6197,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:HTAz0ydCuZkD3PwSJccX7
+UID:QPS4uW4hJGWDB5ICg8kld
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:南町小学校 - テニス
@@ -6211,9 +6211,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:zHQSeC5tzCp6GdCHlJS7z
+UID:9WwwpAab1_9mntb2LOxhO
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:旭町小学校 - バレーボール
@@ -6225,9 +6225,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dWag0fABC4iVKzApaoVyl
+UID:0Hz0-mfqGNeqMkZcBdlOt
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:春日小学校 - ボッチャ
@@ -6239,9 +6239,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:UXUmxRep4977_pZ5xE2l3
+UID:iVYYPHlA3HFB8kUgxdom5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:春日小学校 - 卓球
@@ -6253,9 +6253,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Tf5d44J4JDG29bfJheXSD
+UID:SyfUjeYooBch328liTEpW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:光が丘秋の陽小学校 - 卓球
@@ -6267,9 +6267,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:IuGgKtF7mJwaJBwPL46F6
+UID:vXFJtXDjRsu84xYL0iaZ6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:石神井小学校 - バドミントン
@@ -6281,9 +6281,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:20jThBqFrzGeds3jYep36
+UID:ob27gpLzn3kZT_HFZkMQ3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:上石神井北小学校 - ソフトバレーボール
@@ -6295,9 +6295,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3KMRTSnpEt9UKK_zuXu_6
+UID:d_j1NQL4fi_86IishgEE-
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -6309,9 +6309,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4iMFB5rsV5ykyOMDq8HT2
+UID:XITpXzbjYGrZn_c78khT9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -6323,9 +6323,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xE5LWeb6zisNmL-lXWFQw
+UID:oq0gYJyHd7W9S7lts4uWT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:豊玉中学校 - バドミントン
@@ -6337,9 +6337,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:uqm5-1DcSqAMu0XDKLBE1
+UID:ERqzRAk1ufSKyvCmEHciC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -6351,9 +6351,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aM9BGeoonJ2IE4CY1VZuB
+UID:JgZQYYMs3BMr7EtqKJ3zJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261221T190000
 DTEND:20261221T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -6365,9 +6365,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:I2F2TSTZNWXcirRWIjo20
+UID:NrlV8N2xaly19RU25qVxD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:小竹小学校 - バレーボール
@@ -6379,9 +6379,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SiWEnphxJhrABI76t8auR
+UID:nPus0Tt6ap82m2UaQpwEk
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -6393,9 +6393,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4ew_kKwZZIG9fhnahRUv_
+UID:q0DQcc0pAuu6aUsh649Rv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T180000
 DTEND:20261222T203000
 SUMMARY:開進第一小学校 - 卓球
@@ -6407,9 +6407,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oM-OBp0Lt4LdKm2HkZcCw
+UID:aU9bOPp15oZdv0QRrsTKJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T180000
 DTEND:20261222T203000
 SUMMARY:開進第一小学校 - バドミントン
@@ -6421,9 +6421,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:sd7cN_71e7mJ9QHYQp-9b
+UID:7VanP9vquzfKT3FsKFbvz
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:開進第四小学校 - ラケットテニス
@@ -6435,9 +6435,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:K69cCml0lSKdwBOXMJZG9
+UID:MrzVQzauzokYutbc6r_To
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:南町小学校 - バドミントン
@@ -6449,9 +6449,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:SyAfwf3QetIcSLt1PHeZm
+UID:NyL_22zkXsc4ch2PiLVjL
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:練馬小学校 - 卓球
@@ -6463,9 +6463,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:raJQwlsBOlRkPslb2D9V8
+UID:5N7amQEoQRz9hcoHUaHPY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:練馬小学校 - ラケットテニス
@@ -6477,9 +6477,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Y2oXQHdiiC8vdcHv0utLL
+UID:7miG1Sedk3Pv8kL_S9sV9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:練馬第三小学校 - 卓球
@@ -6491,9 +6491,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0mftsVAAatCK_W9lcNZ3W
+UID:VJYvV_CozE65JEWDLf2vX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:光が丘四季の香小学校 - バレーボール
@@ -6505,9 +6505,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:QWH7vJAw1a4HUouFddb49
+UID:QxrOHteZKugTQd_H958E1
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:大泉第一小学校 - バレーボール
@@ -6519,9 +6519,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ZZHtcnco0dx1tP4W_KJlO
+UID:runqhKQm0mpwZc_YFRmcw
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:大泉学園桜小学校 - 卓球
@@ -6533,9 +6533,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:IWu7BoP0wzQVNKndJaGeu
+UID:P4mv_Tg1bjY_ytMYD8SjN
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:大泉学園桜小学校 - ラケットテニス
@@ -6547,9 +6547,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fmssuVpugT87Z6A3qnw0s
+UID:OOmAn8qBMrt8iWnTGNwFp
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261222T190000
 DTEND:20261222T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -6561,9 +6561,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:NDHuh6L9UKs9oBFzGbjIS
+UID:0DN88wZv2IgC58gdNgv1t
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:早宮小学校 - バドミントン
@@ -6575,9 +6575,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8rz-OY9eaLllKy1p9wfCd
+UID:LKb7TGZn0PQDUmL1OrCLh
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:仲町小学校 - バレーボール
@@ -6589,9 +6589,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Svf_l-2IlbJScinG2_jTX
+UID:R3-Wg9end6OPCwaRx_PEJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:南町小学校 - 卓球
@@ -6603,9 +6603,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:AXhui20b5YYN1zDj3Zkt6
+UID:diElZQPlfIE6Caq8dutoK
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:北町西小学校 - ラケットテニス
@@ -6617,9 +6617,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dke-5g5lH5fXLnXqI8PjV
+UID:OudHvn8gL65CKAR4fDy7k
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T183000
 DTEND:20261223T210000
 SUMMARY:旭町小学校 - バドミントン
@@ -6631,9 +6631,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:nQsoKGt4PyzHuZEUutQ20
+UID:dhgy3wnruOCtM6Tbyq0s9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:春日小学校 - バレーボール
@@ -6645,9 +6645,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:CarFNSmdorD7PizVBjSBX
+UID:Wsp2lbVslJ5JDnE-VdUOX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:光が丘四季の香小学校 - ラケットテニス
@@ -6659,9 +6659,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:W8lCtF2wSBzYvLLOQhL5o
+UID:kAre0v2X9IfvgkNv-Zg-v
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T180000
 DTEND:20261223T200000
 SUMMARY:光が丘春の風小学校 - バスケットボール
@@ -6673,9 +6673,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3wjAuDUMiG3a0Z0aXmH94
+UID:wjGDSadA8hbTMGdW1qzJ7
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:光が丘夏の雲小学校 - 軽スポーツ（バドミントン
@@ -6688,9 +6688,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:DN0D2R9MqK10Ny54gqB0f
+UID:Ne71lxL9HAYBMo4VOZlLJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:石神井小学校 - 卓球
@@ -6702,9 +6702,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lNvRptxv67x0ZpB7R8p33
+UID:wNalzpd7p8L-SWp953jH9
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:石神井小学校 - インディアカ
@@ -6716,9 +6716,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:AnAriqD32xLjWaGF0Nq0B
+UID:AbADQ5VhB-GAlj2o7sF_i
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:上石神井北小学校 - バドミントン
@@ -6730,9 +6730,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Etm5J-LOwaiwUhpS4m4d3
+UID:9VDBG84aCpyspuTfZCRvi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:大泉西小学校 - 卓球
@@ -6744,9 +6744,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pYZzxgQ60_kheRfe5VD2n
+UID:WQUrlRUPbggNeL5kXe-hH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:大泉学園緑小学校 - バレーボール
@@ -6758,9 +6758,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:LBgYRlt1OpD_NlCJvqu50
+UID:mCE2z_U8W6TykPBQxWmoX
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:豊玉中学校 - 硬式テニス
@@ -6772,9 +6772,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Vyo8l2dT6cFxBsOmFbC4q
+UID:Uqb4EMkzLDK6ZvJWHD0VC
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -6786,9 +6786,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JgdgTKcVmIlhh5th_Q8SZ
+UID:ztrvGrObG3emPnlvmnZhl
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:大泉中学校 - バドミントン
@@ -6800,9 +6800,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:yiex866xf6IKEYwzUwxF9
+UID:CYs2uk29TGBkwyQA0xPRy
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261223T190000
 DTEND:20261223T210000
 SUMMARY:大泉中学校 - 卓球
@@ -6814,9 +6814,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:w0J6eX5BCBC2JZmv27Zqs
+UID:APuKLRIJMeyQDybdNJIGH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:豊玉小学校 - バドミントン
@@ -6828,9 +6828,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:OooshG2c1n5K4UM25L7XU
+UID:yPprEIFGQU4f3BKIM-TPH
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:豊玉東小学校 - ラケットテニス
@@ -6842,9 +6842,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:15khNaGIWQPWoLnNm3ijh
+UID:gRukYEgDlm8bdoAhxIK4H
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:練馬小学校 - 軽スポーツ（卓球・ラケットテニス
@@ -6857,9 +6857,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5fz7FPeZMuVz1fd_xk5Ie
+UID:QUWlkk2Ho4jD_HbWTfEpt
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:光が丘夏の雲小学校 - バドミントン
@@ -6871,9 +6871,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:MJYeQmvu6eHjTSDpmTq24
+UID:WTELLwUFHAsa1NSuAqMDY
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:光が丘夏の雲小学校 - 卓球
@@ -6885,9 +6885,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:htkw-6FRwmfuYQ_nPSLJp
+UID:UvQXwTboSnn_ZVHsVaWDB
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:光が丘秋の陽小学校 - 軽スポーツ（バドミントン
@@ -6900,9 +6900,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:JfNIFNSCDGoHNwB6wnAal
+UID:f0RLwOUlw40A_poDJjtsi
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:石神井台小学校 - バドミントン
@@ -6914,9 +6914,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fwzFaIHl0WYbOTVVuPttD
+UID:c3WJNhq0JeV65O0cV5gTW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:上石神井北小学校 - 卓球
@@ -6928,9 +6928,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:W9w2Ot4dPQYs08_VwtKfK
+UID:pFiKCbP-7YlM5A_udiEaI
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:光和小学校 - バドミントン
@@ -6942,9 +6942,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ZOsJ63UygIusW82bq10Ey
+UID:ubnQEfw7jWYUSXZANuYRW
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:大泉第一小学校 - 卓球
@@ -6956,9 +6956,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gawtMYwOXuVxMyaeVO9Mv
+UID:ns4ghVDq_0FVWbbee0y7_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:大泉第一小学校 - バドミントン
@@ -6970,9 +6970,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:e5JiFUfomnuOSsmEZ1b3r
+UID:D7fBCl6OexpfjiL12rsY0
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:大泉南小学校 - バドミントン
@@ -6984,9 +6984,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:S9RSn7EnZNyPcizpqItim
+UID:0JMA35F2H37UuFmPDho6s
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -6998,9 +6998,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:P6rJEJuU8n1T7mBGQ5f4K
+UID:Lz8_zJhtsI51r6sq3XG-F
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:開進第三中学校 - 硬式テニス
@@ -7012,9 +7012,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:If66wPFwoGHBj6rhGKkAv
+UID:t0gaqOkhLmTw6pBka-hcS
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:豊玉小学校 - ラケットテニス
@@ -7026,9 +7026,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:D2onIu5TM8VswbMAdgbY8
+UID:PXZX16um9R8c2H8mcf8q2
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:開進第四小学校 - バドミントン
@@ -7040,9 +7040,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0qsOt7L8A66lHsDJR2lw5
+UID:3hzsscdoJ6Kp5i71xk3tr
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:仲町小学校 - ラケットテニス
@@ -7054,9 +7054,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:BXpSraIKXpDqN6NkZH7ow
+UID:RPuic15B4ike54lc_4J_W
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:北町西小学校 - 軽スポーツ（卓球・ラケットテニ
@@ -7069,9 +7069,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:99oMDLb4Mqhl9Et8XyNDY
+UID:8K3cnVsZyNT1Qv9FwXNc8
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:練馬第三小学校 - バレーボール
@@ -7083,9 +7083,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:KoK4Jj0toMI3YfRhBtwyg
+UID:0DbVgD9Q0EddfYfs2dbk6
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:春日小学校 - バドミントン
@@ -7097,9 +7097,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Vz7NRBftN9GznuhZh7Tfa
+UID:T6ppmcownmeCooaBHQ-IT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:光が丘四季の香小学校 - 卓球
@@ -7111,9 +7111,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:X7U9S92EMUtN4dThVZ655
+UID:6TkstWs_84L4t1czXYsWn
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:大泉南小学校 - バレーボール
@@ -7125,9 +7125,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:RbZ6bCvLPA2uivcAj4Ls1
+UID:L_U0TNBnOCCp8R0KrJbYo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:関中学校 - バドミントン
@@ -7139,9 +7139,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:NNeBEK_HyUnK19zLligPG
+UID:Kns9DFryao0bZaQ8Wyos3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T190000
 DTEND:20261226T210000
 SUMMARY:早宮小学校 - インディアカ
@@ -7153,9 +7153,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GBVhUKPEMSkEHHOpPlZUT
+UID:S_i23cwKfjUlxC5RT98Be
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T130000
 DTEND:20261226T150000
 SUMMARY:石神井西小学校 - ラケットテニス
@@ -7167,9 +7167,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3m6FSUlvNuVOz91BctsGq
+UID:BMXyJtlgzNErBaDXhhQDJ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T190000
 DTEND:20261226T210000
 SUMMARY:大泉第四小学校 - 卓球
@@ -7181,9 +7181,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:TPhQgI-OrPrwItau0O59b
+UID:2JcRxomaxT3V16_GnKVqD
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T190000
 DTEND:20261226T210000
 SUMMARY:大泉第四小学校 - バドミントン
@@ -7195,9 +7195,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2-iUFexV-HNgKlzMSSEeQ
+UID:swukI-uhcH5nYzsgbe5qT
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T140000
 DTEND:20261226T160000
 SUMMARY:大泉西小学校 - バレーボール
@@ -7209,9 +7209,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7TaDMmLUw-IdDbQF1sC-J
+UID:Igm70YVTqH002NWjbYEd_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T183000
 DTEND:20261226T203000
 SUMMARY:大泉学園桜小学校 - バスケットボール
@@ -7223,9 +7223,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:YFSOfp7qNGYrf42HSKR0p
+UID:Vhq9rqn7tkFfF2ZqnMIAV
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261226T190000
 DTEND:20261226T210000
 SUMMARY:橋戸小学校 - ミニバスケット
@@ -7237,9 +7237,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:P28W94DjoAJ1fq73Ju8ai
+UID:whsG1B4-GuYwt4LTCg1Eo
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261227T140000
 DTEND:20261227T160000
 SUMMARY:みらい青空学園（旭丘小学校） - 卓球
@@ -7251,9 +7251,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pAr8CGEVJ4IIvFcZt6Gp3
+UID:PT5r6_nS-ebLW-zJApdQ_
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261227T130000
 DTEND:20261227T150000
 SUMMARY:南町小学校 - パドルテニス
@@ -7265,9 +7265,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GmEEeJ3U43au0BYE_wTy6
+UID:k29mIBOBUPbGbQQaCpH6t
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261227T120000
 DTEND:20261227T140000
 SUMMARY:北町西小学校 - バレーボール
@@ -7279,9 +7279,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qnJ74SX4qz3B2O_1Rv1-V
+UID:l0wJPZYuVvzR2DrHY_9Tm
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261227T100000
 DTEND:20261227T120000
 SUMMARY:石神井西小学校 - バドミントン
@@ -7293,9 +7293,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6tWDtbURx3dVLG4-NUWE2
+UID:mHLKSPwNcfnDb1vArkiVa
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261227T150000
 DTEND:20261227T170000
 SUMMARY:光和小学校 - 卓球
@@ -7307,9 +7307,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6pK7AfebAeNs5iO6rTENK
+UID:Jn9h8Ew6a173it6LZhlgB
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261227T123000
 DTEND:20261227T143000
 SUMMARY:関中学校 - バレーボール
@@ -7321,9 +7321,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:grP3lEzYfpZfi-tthuSFm
+UID:v_4Oj3qNqrKDTD562QrZ5
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261228T190000
 DTEND:20261228T210000
 SUMMARY:豊玉小学校 - 卓球
@@ -7335,9 +7335,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:Q3BdxHyLG6yKf77svp6mw
+UID:KPPOaPv-UgRM3AyIfIDIZ
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261228T190000
 DTEND:20261228T210000
 SUMMARY:春日小学校 - ボッチャ
@@ -7349,9 +7349,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cM1qyFPIcnKFAyP-fTUP_
+UID:OmKXQcrfq8bLvPPppb3Ru
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261228T190000
 DTEND:20261228T210000
 SUMMARY:春日小学校 - 卓球
@@ -7363,9 +7363,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:IKGzDMH-F6Bzx6nbiU-l9
+UID:8yeCFdaN3UxK0bYGTfkCv
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261228T190000
 DTEND:20261228T210000
 SUMMARY:大泉学園緑小学校 - ソフトバレーボール
@@ -7377,9 +7377,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rlyTRfawda3DjoeJdV-yc
+UID:-P0LIihWirgnAPLQ2ZCu3
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261228T190000
 DTEND:20261228T210000
 SUMMARY:大泉中学校 - ラケットテニス
@@ -7391,9 +7391,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:kGjCKDRzVe42EKY37ETIz
+UID:EMW6jH3vNKN7KB8eY3uir
 SEQUENCE:0
-DTSTAMP:20261224T021704
+DTSTAMP:20261224T095522
 DTSTART:20261228T190000
 DTEND:20261228T210000
 SUMMARY:大泉中学校 - バドミントン
