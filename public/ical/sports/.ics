@@ -1,22 +1,36 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:--//Nerima Gym Calendar//NONSGML v1.0//EN
-NAME:練馬区 学校体育館個人開放 - ミニテニス
-X-WR-CALNAME:練馬区 学校体育館個人開放 - ミニテニス
+NAME:練馬区 学校体育館個人開放 - テニス
+X-WR-CALNAME:練馬区 学校体育館個人開放 - テニス
 TIMEZONE-ID:Asia/Tokyo
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:dstKGOYpf6tK9Vu2nGhOc
+UID:pFatPMX4FZXy9aJztZ2UO
 SEQUENCE:0
-DTSTAMP:20261227T155504
-DTSTART:20261219T180000
-DTEND:20261219T210000
-SUMMARY:旭町小学校 - ミニテニス
-LOCATION:旭町小学校
-DESCRIPTION:学校: 旭町小学校\n種目: ミニテニス\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/kojinka
- ihounittei.html
+DTSTAMP:20261228T015744
+DTSTART:20261221T190000
+DTEND:20261221T210000
+SUMMARY:南町小学校 - テニス
+LOCATION:南町小学校
+DESCRIPTION:学校: 南町小学校\n種目: テニス\n詳細: https://ww
+ w.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/kojinkaihouni
+ ttei.html
 URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
+END:VEVENT
+BEGIN:VEVENT
+UID:KesVBWLgUakvejjrntAIq
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270118T190000
+DTEND:20270118T210000
+SUMMARY:南町小学校 - テニス
+LOCATION:南町小学校
+DESCRIPTION:学校: 南町小学校\n種目: テニス\n詳細: https://ww
+ w.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikukannkai
+ hou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 END:VCALENDAR

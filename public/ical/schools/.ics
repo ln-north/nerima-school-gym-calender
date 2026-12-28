@@ -6,135 +6,9 @@ X-WR-CALNAME:練馬区 学校体育館個人開放 - 関中学校
 TIMEZONE-ID:Asia/Tokyo
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:ufPvyddgXSNg5zWHAXKKY
+UID:YaOqmyoKhvbIhnpfaDNsv
 SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261106T190000
-DTEND:20261106T210000
-SUMMARY:関中学校 - バドミントン
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:rfPQygLr7s7hue9L8pMV7
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261108T123000
-DTEND:20261108T143000
-SUMMARY:関中学校 - バレーボール
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バレーボール\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:4R10gahur4XxhdsXNsNIT
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261109T190000
-DTEND:20261109T210000
-SUMMARY:関中学校 - バドミントン
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:Zk_iWfxuBMvdfoa5wqn8Q
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261113T190000
-DTEND:20261113T210000
-SUMMARY:関中学校 - バドミントン
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:10MPKGXNwBbJFlRJWsD-T
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261120T190000
-DTEND:20261120T210000
-SUMMARY:関中学校 - バドミントン
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:hW_kCNcI6u2hlXs9rXoAB
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261122T123000
-DTEND:20261122T143000
-SUMMARY:関中学校 - バレーボール
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バレーボール\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:-IosDL14VmiYP1jsTCQGS
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261127T190000
-DTEND:20261127T210000
-SUMMARY:関中学校 - バドミントン
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:88E-ulIpear80vIZ_9n5A
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261129T123000
-DTEND:20261129T143000
-SUMMARY:関中学校 - バレーボールお楽しみ会
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バレーボールお楽しみ
- 会\n詳細: https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/g
- akkokaiho/taiikukannkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ANWf7W7x_5ENKkO30u5Ek
-SEQUENCE:0
-DTSTAMP:20261227T155503
-DTSTART:20261130T190000
-DTEND:20261130T210000
-SUMMARY:関中学校 - バドミントン
-LOCATION:関中学校
-DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
- s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
- annkaihou3.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/taiikukannkaihou3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:Mzkj6PrYB5SNvnNJYJySY
-SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261204T190000
 DTEND:20261204T210000
 SUMMARY:関中学校 - バドミントン
@@ -146,9 +20,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:weGNUEGPRchzracrmOyAu
+UID:_vgtuxa8SAYI1eBFRgpWC
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261207T190000
 DTEND:20261207T210000
 SUMMARY:関中学校 - バドミントン
@@ -160,9 +34,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:GVTWwwT915FRooNuz4wT1
+UID:pTUWeKZveno9BLkkixMcc
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:関中学校 - バドミントン
@@ -174,9 +48,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:soKyA0pBgNwTvsjpzScGk
+UID:RZSfxQzQQNCOn8LO2fZYO
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261213T123000
 DTEND:20261213T143000
 SUMMARY:関中学校 - バレーボール
@@ -188,9 +62,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:tVjNG-ttAAijx4fLbC0cu
+UID:7uJHQsIug7BuM3FfBnGvW
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261214T190000
 DTEND:20261214T210000
 SUMMARY:関中学校 - バドミントン
@@ -202,9 +76,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:hxNkiF9_9wHyPimzAROEx
+UID:DdFdPTmsMEO-F8KkBYNHJ
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:関中学校 - バドミントン
@@ -216,9 +90,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:FTX8AjCKm-X51BL4dY5Ww
+UID:EcBi-GuLi5clK6McQtxP5
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:関中学校 - バドミントン
@@ -230,9 +104,9 @@ URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
 END:VEVENT
 BEGIN:VEVENT
-UID:qEicI8xDSqEovAwxt_LWW
+UID:cWhtUFVYch6iJ_mP8OQxw
 SEQUENCE:0
-DTSTAMP:20261227T155503
+DTSTAMP:20261228T015744
 DTSTART:20261227T123000
 DTEND:20261227T143000
 SUMMARY:関中学校 - バレーボール
@@ -242,5 +116,117 @@ DESCRIPTION:学校: 関中学校\n種目: バレーボール\n詳細: http
  ihounittei.html
 URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/kojinkaihounittei.html
+END:VEVENT
+BEGIN:VEVENT
+UID:omevF0ZRHvu9a6R40qmwH
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270104T190000
+DTEND:20270104T210000
+SUMMARY:関中学校 - バドミントン
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:vDo_NZJYwulUh7jlVJnx3
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270108T190000
+DTEND:20270108T210000
+SUMMARY:関中学校 - バドミントン
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:Pla52om2h_nxUSRdf08kP
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270110T123000
+DTEND:20270110T143000
+SUMMARY:関中学校 - バレーボール
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バレーボール\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1gVe7_6-NY1TVvGQbIDWm
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270115T190000
+DTEND:20270115T210000
+SUMMARY:関中学校 - バドミントン
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:Yr6GS-E0u3oncYZeOI-48
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270118T190000
+DTEND:20270118T210000
+SUMMARY:関中学校 - バドミントン
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gd6JqAFO91p5Hr_x5q2gZ
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270122T190000
+DTEND:20270122T210000
+SUMMARY:関中学校 - バドミントン
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:xaaI7gwaT1psXleotCQyF
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270124T123000
+DTEND:20270124T143000
+SUMMARY:関中学校 - バレーボール
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バレーボール\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:xjGxUjSn5byt1isuCmzxN
+SEQUENCE:0
+DTSTAMP:20261228T015744
+DTSTART:20270129T190000
+DTEND:20270129T210000
+SUMMARY:関中学校 - バドミントン
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バドミントン\n詳細: http
+ s://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikuk
+ annkaihou3.html
+URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
+ gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
 END:VCALENDAR
