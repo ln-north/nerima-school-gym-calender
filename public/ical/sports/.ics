@@ -1,35 +1,23 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:--//Nerima Gym Calendar//NONSGML v1.0//EN
-NAME:練馬区 学校体育館個人開放 - テニス
-X-WR-CALNAME:練馬区 学校体育館個人開放 - テニス
+NAME:練馬区 学校体育館個人開放 - バレーボールお楽し
+ み会
+X-WR-CALNAME:練馬区 学校体育館個人開放 - バレーボールお
+ 楽しみ会
 TIMEZONE-ID:Asia/Tokyo
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:pFatPMX4FZXy9aJztZ2UO
+UID:v4vhiUHA9uwoJJ6n-PjYf
 SEQUENCE:0
-DTSTAMP:20261228T015744
-DTSTART:20261221T190000
-DTEND:20261221T210000
-SUMMARY:南町小学校 - テニス
-LOCATION:南町小学校
-DESCRIPTION:学校: 南町小学校\n種目: テニス\n詳細: https://ww
- w.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/kojinkaihouni
- ttei.html
-URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
- gakkokaiho/kojinkaihounittei.html
-END:VEVENT
-BEGIN:VEVENT
-UID:KesVBWLgUakvejjrntAIq
-SEQUENCE:0
-DTSTAMP:20261228T015744
-DTSTART:20270118T190000
-DTEND:20270118T210000
-SUMMARY:南町小学校 - テニス
-LOCATION:南町小学校
-DESCRIPTION:学校: 南町小学校\n種目: テニス\n詳細: https://ww
- w.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/gakkokaiho/taiikukannkai
- hou3.html
+DTSTAMP:20261228T093753
+DTSTART:20270131T123000
+DTEND:20270131T153000
+SUMMARY:関中学校 - バレーボールお楽しみ会
+LOCATION:関中学校
+DESCRIPTION:学校: 関中学校\n種目: バレーボールお楽しみ
+ 会\n詳細: https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/g
+ akkokaiho/taiikukannkaihou3.html
 URL;VALUE=URI:https://www.city.nerima.tokyo.jp/kankomoyoshi/shogaigakushu/
  gakkokaiho/taiikukannkaihou3.html
 END:VEVENT
